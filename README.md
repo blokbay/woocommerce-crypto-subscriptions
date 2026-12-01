@@ -1,4 +1,4 @@
-# Blokbay Crypto Subscriptions for WooCommerce
+# Blokbay Crypto Subscriptions for WooCommerce: recurring payments in USDT, USDC, Bitcoin
 
 Recurring crypto payments for WooCommerce: weekly, monthly or yearly plans paid in USDT, USDC, ETH, BTC or SOL, straight to your own wallet. 1% per payment, no monthly fee. License GPL-2.0-or-later.
 
@@ -22,6 +22,36 @@ Crypto wallets cannot be charged automatically, and this plugin never tries to. 
 3. WooCommerce > Settings > Payments > **Crypto subscriptions (Blokbay)**: paste the keys and save. If the Blokbay Crypto Payment Gateway plugin is already configured, the keys can stay empty.
 4. Create a product of type **Crypto subscription**.
 5. Place a small real order to test (there is no test mode with fake money).
+
+## Facts
+| | |
+|---|---|
+| What it is | WordPress plugin that adds crypto subscriptions (recurring crypto payments) to WooCommerce |
+| Coins | USDT, USDC, ETH, BTC, SOL |
+| Networks | Ethereum, Polygon, BNB Chain, Base, Arbitrum, Bitcoin, Solana |
+| Fee | 1% per payment, no monthly fee, no setup fee |
+| Custody | Non-custodial: each payment goes from the customer to the merchant's own wallet |
+| Documents | None required to start |
+| Renewal model | Invoice with a Pay now link at every due date (no automatic wallet charge) |
+| Requirements | WordPress 6.6+, WooCommerce, PHP 7.4+ |
+| License | GPL-2.0-or-later |
+| Version | 1.0.0 |
+
+## FAQ
+**How do I accept recurring crypto payments in WooCommerce?**
+Install this plugin, connect it to a Blokbay account with your wallet addresses, and create a product of type *Crypto subscription* with a price and a period. Customers pay each renewal from an emailed Pay now link.
+
+**Can a crypto wallet be charged automatically every month?**
+No. A wallet only moves funds when its owner signs. This plugin sends a payment link before each due date, with reminders, a grace period and automatic suspension if the renewal is not paid.
+
+**Which stablecoins can customers use for a subscription?**
+USDT and USDC on the supported networks, plus ETH, Bitcoin and SOL.
+
+**Does it work with WooCommerce Subscriptions?**
+Yes, as a payment method with manual renewals. It also works on its own, without WooCommerce Subscriptions.
+
+**Who holds the money?**
+The merchant. Payments go straight to the merchant's wallet; Blokbay never holds them.
 
 Non-custodial: Blokbay never holds the money, so it cannot freeze it. No documents required to start.
 
