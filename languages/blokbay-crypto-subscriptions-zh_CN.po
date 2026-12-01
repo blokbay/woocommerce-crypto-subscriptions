@@ -1,0 +1,484 @@
+msgid ""
+msgstr ""
+"Language: zh_CN\n"
+"Project-Id-Version: Blokbay Crypto Subscriptions 1.0.0\n"
+"Report-Msgid-Bugs-To: https://wordpress.org/support/plugin/blokbay-crypto-subscriptions\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"POT-Creation-Date: 2026-12-01 00:00+0000\n"
+"PO-Revision-Date: 2026-12-01 00:00+0000\n"
+"Last-Translator: Blokbay <mail@blokbay.com>\n"
+"Language-Team: Blokbay <mail@blokbay.com>\n"
+"X-Domain: blokbay-crypto-subscriptions\n"
+"Plural-Forms: nplurals=1; plural=0;\n"
+
+#: blokbay-crypto-subscriptions.php:180
+msgid "Settings"
+msgstr "设置"
+
+#: includes/class-blokbay-subs-account.php:49 includes/class-blokbay-subs-account.php:54 includes/class-blokbay-subs-account.php:65 includes/class-blokbay-subs-store.php:52 includes/class-blokbay-subs-store.php:54
+msgid "Crypto subscriptions"
+msgstr "加密货币订阅"
+
+#: includes/class-blokbay-subs-account.php:74
+msgid "You have no crypto subscriptions yet."
+msgstr "你还没有加密货币订阅。"
+
+#: includes/class-blokbay-subs-account.php:78 includes/class-blokbay-subs-account.php:86 includes/class-blokbay-subs-admin.php:37
+msgid "Subscription"
+msgstr "订阅"
+
+#: includes/class-blokbay-subs-account.php:78 includes/class-blokbay-subs-account.php:92 includes/class-blokbay-subs-admin.php:38
+msgid "Status"
+msgstr "状态"
+
+#: includes/class-blokbay-subs-account.php:78 includes/class-blokbay-subs-account.php:93 includes/class-blokbay-subs-admin.php:40
+msgid "Amount"
+msgstr "金额"
+
+#: includes/class-blokbay-subs-account.php:78 includes/class-blokbay-subs-account.php:94 includes/class-blokbay-subs-admin.php:41
+msgid "Next payment"
+msgstr "下次付款"
+
+#: includes/class-blokbay-subs-account.php:78 includes/class-blokbay-subs-account.php:103
+msgid "Actions"
+msgstr "操作"
+
+#. translators: 1: payments made, 2: total number of payments.
+#: includes/class-blokbay-subs-account.php:89 includes/class-blokbay-subs-admin.php:68
+#, php-format
+msgid "Payments: %1$d of %2$d"
+msgstr "付款：第 %1$d 次，共 %2$d 次"
+
+#. translators: %s: date.
+#: includes/class-blokbay-subs-account.php:97
+#, php-format
+msgid "Active until %s"
+msgstr "有效期至 %s"
+
+#: includes/class-blokbay-subs-account.php:105 includes/class-blokbay-subs-account.php:107 includes/class-blokbay-subs-renewals.php:482
+msgid "Pay now"
+msgstr "立即付款"
+
+#: includes/class-blokbay-subs-account.php:110 includes/class-blokbay-subs-admin.php:98
+msgid "Cancel"
+msgstr "取消"
+
+#: includes/class-blokbay-subs-account.php:110 includes/class-blokbay-subs-admin.php:98
+msgid "Cancel this subscription?"
+msgstr "要取消此订阅吗？"
+
+#: includes/class-blokbay-subs-account.php:147 includes/class-blokbay-subs-account.php:157 includes/class-blokbay-subs-account.php:166 includes/class-blokbay-subs-admin.php:131 includes/class-blokbay-subs-admin.php:170
+msgid "This subscription cannot be changed."
+msgstr "此订阅无法更改。"
+
+#. translators: %s: date.
+#: includes/class-blokbay-subs-account.php:162
+#, php-format
+msgid "Subscription cancelled. It stays active until %s."
+msgstr "订阅已取消，将保持有效至 %s。"
+
+#: includes/class-blokbay-subs-account.php:164 includes/class-blokbay-subs-admin.php:169
+msgid "Subscription cancelled."
+msgstr "订阅已取消。"
+
+#: includes/class-blokbay-subs-admin.php:39
+msgid "Customer"
+msgstr "客户"
+
+#: includes/class-blokbay-subs-admin.php:42
+msgid "Open renewal"
+msgstr "打开续订"
+
+#: includes/class-blokbay-subs-admin.php:95
+msgid "Send payment link now"
+msgstr "立即发送付款链接"
+
+#: includes/class-blokbay-subs-admin.php:168
+msgid "Payment link sent to the customer."
+msgstr "付款链接已发送给客户。"
+
+#: includes/class-blokbay-subs-blocks.php:66 includes/class-blokbay-subs-gateway.php:34 includes/class-blokbay-subs-gateway.php:55
+msgid "Pay with crypto"
+msgstr "使用加密货币付款"
+
+#: includes/class-blokbay-subs-gateway.php:24
+msgid "Crypto subscriptions (Blokbay)"
+msgstr "加密货币订阅（Blokbay）"
+
+#: includes/class-blokbay-subs-gateway.php:25
+msgid "Recurring crypto payments: the customer pays the first period at checkout and every renewal with a payment link sent by email. Funds go straight to your wallet, 1% per payment, no monthly fee."
+msgstr "加密货币定期付款：客户在结账时支付第一个周期，之后每次续订都通过电子邮件发送的付款链接支付。资金直接进入你的钱包，每笔付款 1%，无月费。"
+
+#: includes/class-blokbay-subs-gateway.php:35 includes/class-blokbay-subs-gateway.php:60
+msgid "Pay in crypto (USDT, USDC, ETH, BTC or SOL). Renewals are paid with a link sent by email: nothing is charged automatically."
+msgstr "使用加密货币付款（USDT、USDC、ETH、BTC 或 SOL）。续订通过电子邮件发送的链接支付：不会自动扣款。"
+
+#: includes/class-blokbay-subs-gateway.php:47
+msgid "Enable"
+msgstr "启用"
+
+#: includes/class-blokbay-subs-gateway.php:49
+msgid "Enable crypto subscriptions with Blokbay"
+msgstr "通过 Blokbay 启用加密货币订阅"
+
+#: includes/class-blokbay-subs-gateway.php:53
+msgid "Title"
+msgstr "标题"
+
+#: includes/class-blokbay-subs-gateway.php:58
+msgid "Description"
+msgstr "描述"
+
+#: includes/class-blokbay-subs-gateway.php:63
+msgid "Blokbay account"
+msgstr "Blokbay 账户"
+
+#: includes/class-blokbay-subs-gateway.php:65
+msgid "Leave the three keys empty to use the keys already saved in the Blokbay Crypto Payment Gateway plugin."
+msgstr "三个密钥留空即可使用 Blokbay Crypto Payment Gateway 插件中已保存的密钥。"
+
+#: includes/class-blokbay-subs-gateway.php:68
+msgid "Secret key"
+msgstr "私钥"
+
+#: includes/class-blokbay-subs-gateway.php:70
+msgid "sk_live_... from Blokbay, Payments on your site."
+msgstr "sk_live_...，来自 Blokbay 的“在你的网站收款”。"
+
+#: includes/class-blokbay-subs-gateway.php:73
+msgid "Public key"
+msgstr "公钥"
+
+#: includes/class-blokbay-subs-gateway.php:75
+msgid "pk_live_... (checked on every webhook)."
+msgstr "pk_live_...（每次 webhook 都会校验）。"
+
+#: includes/class-blokbay-subs-gateway.php:78
+msgid "Webhook signing secret"
+msgstr "Webhook 签名密钥"
+
+#. translators: 1: webhook address of this plugin, 2: webhook address of the Blokbay Crypto Payment Gateway plugin.
+#: includes/class-blokbay-subs-gateway.php:81
+#, php-format
+msgid "whsec_... In Blokbay set the webhook URL to %1$s. If the Blokbay Crypto Payment Gateway plugin is active, keep its webhook URL (%2$s): renewal payments are read from it too."
+msgstr "whsec_...。在 Blokbay 中将 webhook URL 设置为 %1$s。如果 Blokbay Crypto Payment Gateway 插件已启用，请保留其 webhook URL（%2$s）：续订付款也会从中读取。"
+
+#: includes/class-blokbay-subs-gateway.php:84
+msgid "API address"
+msgstr "API 地址"
+
+#: includes/class-blokbay-subs-gateway.php:87
+msgid "Leave as it is."
+msgstr "保持不变即可。"
+
+#: includes/class-blokbay-subs-gateway.php:90
+msgid "Renewals"
+msgstr "续订"
+
+#: includes/class-blokbay-subs-gateway.php:92
+msgid "At every renewal a renewal order is created and the customer receives the payment link by email. Unpaid subscriptions are suspended after the grace period and expire later."
+msgstr "每次续订都会创建一个续订订单，客户会通过电子邮件收到付款链接。未付款的订阅在宽限期后暂停，之后过期。"
+
+#: includes/class-blokbay-subs-gateway.php:95
+msgid "Send the payment link"
+msgstr "发送付款链接"
+
+#: includes/class-blokbay-subs-gateway.php:98
+msgid "Days before the due date."
+msgstr "到期日前的天数。"
+
+#: includes/class-blokbay-subs-gateway.php:101
+msgid "Reminders"
+msgstr "提醒"
+
+#: includes/class-blokbay-subs-gateway.php:104
+msgid "Days after the due date, separated by commas (0 = on the due date). Leave empty for no reminders."
+msgstr "到期日后的天数，用逗号分隔（0 = 到期当天）。留空则不发送提醒。"
+
+#: includes/class-blokbay-subs-gateway.php:107
+msgid "Grace period"
+msgstr "宽限期"
+
+#: includes/class-blokbay-subs-gateway.php:110
+msgid "Days after the due date during which an unpaid subscription stays active. Then it is suspended."
+msgstr "到期日后未付款订阅仍保持有效的天数，之后将暂停。"
+
+#: includes/class-blokbay-subs-gateway.php:113
+msgid "Expiry"
+msgstr "过期"
+
+#: includes/class-blokbay-subs-gateway.php:116
+msgid "Days after the suspension: if the renewal is still unpaid, the subscription expires and the renewal order is cancelled."
+msgstr "暂停后的天数：如果续订仍未付款，订阅将过期，续订订单将被取消。"
+
+#. translators: 1: store currency, 2: list of accepted currencies.
+#: includes/class-blokbay-subs-gateway.php:277
+#, php-format
+msgid "Blokbay accepts prices in %2$s. This store works in %1$s, so the crypto payment method stays hidden at checkout."
+msgstr "Blokbay 接受以 %2$s 计价。此商店使用 %1$s，因此结账时不显示加密货币付款方式。"
+
+#: includes/class-blokbay-subs-gateway.php:281
+msgid "Connect your Blokbay account: until a secret key is saved, the method stays hidden at checkout."
+msgstr "连接你的 Blokbay 账户：在保存私钥之前，结账时不会显示此付款方式。"
+
+#: includes/class-blokbay-subs-gateway.php:281
+msgid "Create a free account, add your wallet addresses in \"Payments on your site\", then paste the secret key, the public key and the webhook signing secret below. No documents are needed."
+msgstr "创建免费账户，在“在你的网站收款”中添加你的钱包地址，然后在下方粘贴私钥、公钥和 webhook 签名密钥。无需任何文件。"
+
+#: includes/class-blokbay-subs-gateway.php:281
+msgid "Connect your Blokbay account"
+msgstr "连接你的 Blokbay 账户"
+
+#: includes/class-blokbay-subs-gateway.php:283
+msgid "Using the keys of the Blokbay Crypto Payment Gateway plugin."
+msgstr "正在使用 Blokbay Crypto Payment Gateway 插件的密钥。"
+
+#: includes/class-blokbay-subs-gateway.php:312
+msgid "The crypto payment could not be created. Please try again or choose another method."
+msgstr "无法创建加密货币付款。请重试或选择其他付款方式。"
+
+#: includes/class-blokbay-subs-gateway.php:315
+msgid "Waiting for the crypto payment (Blokbay)."
+msgstr "等待加密货币付款（Blokbay）。"
+
+#. translators: %s: order number.
+#: includes/class-blokbay-subs-gateway.php:340
+#, php-format
+msgid "Order %s"
+msgstr "订单 %s"
+
+#: includes/class-blokbay-subs-gateway.php:437
+msgid "Blokbay: amount does not match the order, check it in the Blokbay dashboard."
+msgstr "Blokbay：金额与订单不符，请在 Blokbay 控制面板中核查。"
+
+#. translators: 1: coin (USDT, USDC, ETH, BTC, SOL), 2: network, 3: transaction hash.
+#: includes/class-blokbay-subs-gateway.php:445
+#, php-format
+msgid "Blokbay: paid in %1$s on %2$s. Transaction %3$s"
+msgstr "Blokbay：已于 %2$s 以 %1$s 付款。交易 %3$s"
+
+#: includes/class-blokbay-subs-gateway.php:451
+msgid "Blokbay: the crypto payment was not made in time."
+msgstr "Blokbay：未按时完成加密货币付款。"
+
+#: includes/class-blokbay-subs-product.php:72 includes/class-blokbay-subs-store.php:53
+msgid "Crypto subscription"
+msgstr "加密货币订阅"
+
+#: includes/class-blokbay-subs-product.php:108
+msgid "Billing period"
+msgstr "计费周期"
+
+#: includes/class-blokbay-subs-product.php:111
+msgid "Every week"
+msgstr "每周"
+
+#: includes/class-blokbay-subs-product.php:112
+msgid "Every month"
+msgstr "每月"
+
+#: includes/class-blokbay-subs-product.php:113
+msgid "Every year"
+msgstr "每年"
+
+#: includes/class-blokbay-subs-product.php:116
+msgid "The regular price is paid at sign-up and then once per period, with a crypto payment link sent by email."
+msgstr "常规价格在注册时支付，之后每个周期支付一次，付款链接通过电子邮件发送。"
+
+#: includes/class-blokbay-subs-product.php:122 includes/class-blokbay-subs-product.php:206
+msgid "Number of payments"
+msgstr "付款次数"
+
+#: includes/class-blokbay-subs-product.php:125
+msgid "Until cancelled"
+msgstr "直到取消"
+
+#: includes/class-blokbay-subs-product.php:131
+msgid "Optional. Total number of payments, the first one included. Leave empty for a subscription that runs until it is cancelled."
+msgstr "可选。付款总次数，包括第一次。留空则订阅持续到取消为止。"
+
+#. translators: %d: total number of payments.
+#: includes/class-blokbay-subs-product.php:183
+#, php-format
+msgid "Number of payments: %d"
+msgstr "付款次数：%d"
+
+#: includes/class-blokbay-subs-product.php:201
+msgid "Renewal"
+msgstr "续订"
+
+#. translators: 1: subscription number, 2: date of the next payment.
+#: includes/class-blokbay-subs-renewals.php:134
+#, php-format
+msgid "Crypto subscription #%1$d started. Next payment: %2$s."
+msgstr "加密货币订阅 #%1$d 已开始。下次付款：%2$s。"
+
+#. translators: 1: subscription number, 2: date of the next payment.
+#: includes/class-blokbay-subs-renewals.php:166
+#, php-format
+msgid "Crypto subscription #%1$d renewed. Next payment: %2$s."
+msgstr "加密货币订阅 #%1$d 已续订。下次付款：%2$s。"
+
+#: includes/class-blokbay-subs-renewals.php:225 includes/class-blokbay-subs-wcs.php:126
+msgid "Payment reminder sent to the customer."
+msgstr "付款提醒已发送给客户。"
+
+#: includes/class-blokbay-subs-renewals.php:242
+msgid "Blokbay: renewal not paid, the crypto subscription has expired."
+msgstr "Blokbay：续订未付款，加密货币订阅已过期。"
+
+#: includes/class-blokbay-subs-renewals.php:266 includes/class-blokbay-subs-renewals.php:419
+msgid "Crypto subscription cancelled: renewal no longer due."
+msgstr "加密货币订阅已取消：无需再续订付款。"
+
+#. translators: %d: subscription number.
+#: includes/class-blokbay-subs-renewals.php:338
+#, php-format
+msgid "Renewal order of crypto subscription #%d. Payment link sent to the customer."
+msgstr "加密货币订阅 #%d 的续订订单。付款链接已发送给客户。"
+
+#: includes/class-blokbay-subs-renewals.php:376
+msgid "This payment link is not valid."
+msgstr "此付款链接无效。"
+
+#: includes/class-blokbay-subs-renewals.php:385
+msgid "The crypto payment could not be created. Please try again in a few minutes."
+msgstr "无法创建加密货币付款。请几分钟后重试。"
+
+#. translators: %s: product name.
+#: includes/class-blokbay-subs-renewals.php:454
+#, php-format
+msgid "Renewal of your subscription: %s"
+msgstr "你的订阅续订：%s"
+
+#. translators: %s: product name.
+#: includes/class-blokbay-subs-renewals.php:455
+msgid "Your subscription renews soon"
+msgstr "你的订阅即将续订"
+
+#. translators: 1: product name, 2: due date, 3: amount.
+#: includes/class-blokbay-subs-renewals.php:457
+#, php-format
+msgid "Your subscription to %1$s renews on %2$s. Amount: %3$s. Pay with the button below in USDT, USDC or another coin, from your wallet or an exchange. Nothing is charged automatically."
+msgstr "你的 %1$s 订阅将于 %2$s 续订。金额：%3$s。点击下方按钮，用 USDT、USDC 或其他币种从你的钱包或交易所付款。不会自动扣款。"
+
+#. translators: %s: product name.
+#: includes/class-blokbay-subs-renewals.php:461
+#, php-format
+msgid "Reminder: renewal of %s to pay"
+msgstr "提醒：%s 的续订待付款"
+
+#. translators: %s: product name.
+#: includes/class-blokbay-subs-renewals.php:462
+msgid "Your renewal is waiting for payment"
+msgstr "你的续订正在等待付款"
+
+#. translators: 1: product name, 2: due date, 3: amount, 4: last day before the suspension.
+#: includes/class-blokbay-subs-renewals.php:464
+#, php-format
+msgid "The renewal of %1$s was due on %2$s and has not been paid yet. Amount: %3$s. Pay by %4$s to keep your subscription active."
+msgstr "%1$s 的续订已于 %2$s 到期，尚未付款。金额：%3$s。请在 %4$s 前付款以保持订阅有效。"
+
+#. translators: %s: product name.
+#: includes/class-blokbay-subs-renewals.php:468
+#, php-format
+msgid "Your subscription is suspended: %s"
+msgstr "你的订阅已暂停：%s"
+
+#. translators: %s: product name.
+#: includes/class-blokbay-subs-renewals.php:469
+msgid "Subscription suspended"
+msgstr "订阅已暂停"
+
+#. translators: 1: product name, 2: expiry date.
+#: includes/class-blokbay-subs-renewals.php:471
+#, php-format
+msgid "We have not received the renewal payment, so your subscription to %1$s is suspended. Pay now to reactivate it at once. Without payment it expires on %2$s."
+msgstr "我们未收到续订付款，因此你的 %1$s 订阅已暂停。立即付款即可马上恢复。如未付款，订阅将于 %2$s 过期。"
+
+#. translators: %s: product name.
+#: includes/class-blokbay-subs-renewals.php:475
+#, php-format
+msgid "Your subscription has expired: %s"
+msgstr "你的订阅已过期：%s"
+
+#. translators: %s: product name.
+#: includes/class-blokbay-subs-renewals.php:476
+msgid "Subscription expired"
+msgstr "订阅已过期"
+
+#. translators: %s: product name.
+#: includes/class-blokbay-subs-renewals.php:478
+#, php-format
+msgid "Your subscription to %s has expired because the renewal was not paid. You can subscribe again from the store at any time."
+msgstr "由于续订未付款，你的 %s 订阅已过期。你可以随时在商店重新订阅。"
+
+#: includes/class-blokbay-subs-renewals.php:485
+msgid "You can see and cancel your subscriptions in your account:"
+msgstr "你可以在账户中查看和取消订阅："
+
+#: includes/class-blokbay-subs-store.php:55
+msgid "No crypto subscriptions yet."
+msgstr "暂无加密货币订阅。"
+
+#: includes/class-blokbay-subs-store.php:214
+msgid "Pending"
+msgstr "待处理"
+
+#: includes/class-blokbay-subs-store.php:215
+msgid "Active"
+msgstr "有效"
+
+#: includes/class-blokbay-subs-store.php:216
+msgid "Suspended"
+msgstr "已暂停"
+
+#: includes/class-blokbay-subs-store.php:217
+msgid "Pending cancellation"
+msgstr "待取消"
+
+#: includes/class-blokbay-subs-store.php:218
+msgid "Cancelled"
+msgstr "已取消"
+
+#: includes/class-blokbay-subs-store.php:219
+msgid "Expired"
+msgstr "已过期"
+
+#: includes/class-blokbay-subs-store.php:220
+msgid "Ended"
+msgstr "已结束"
+
+#: includes/class-blokbay-subs-store.php:243
+msgid "every week"
+msgstr "每周"
+
+#: includes/class-blokbay-subs-store.php:244
+msgid "every month"
+msgstr "每月"
+
+#: includes/class-blokbay-subs-store.php:245
+msgid "every year"
+msgstr "每年"
+
+#. translators: 1: amount, 2: billing period ("every month").
+#: includes/class-blokbay-subs-store.php:259
+#, php-format
+msgid "%1$s %2$s"
+msgstr "%2$s %1$s"
+
+#: includes/class-blokbay-subs-wcs.php:85
+msgid "Blokbay: payment link sent to the customer."
+msgstr "Blokbay：付款链接已发送给客户。"
+
+#. Plugin Name of the plugin
+#: blokbay-crypto-subscriptions.php
+msgid "Blokbay Crypto Subscriptions for WooCommerce – USDT, USDC Recurring Payments"
+msgstr "Blokbay WooCommerce 加密货币订阅 – USDT、USDC 定期付款"
+
+#. Description of the plugin
+#: blokbay-crypto-subscriptions.php
+msgid "Crypto subscriptions and recurring crypto payments for WooCommerce: weekly, monthly or yearly plans paid in USDT, USDC, ETH, BTC or SOL. Every renewal is a payment link sent by email, paid straight to your wallet. Works alone or with WooCommerce Subscriptions. 1% per payment."
+msgstr "适用于 WooCommerce 的加密货币订阅和定期付款：按周、按月或按年的方案，以 USDT、USDC、ETH、BTC 或 SOL 支付。每次续订都是通过电子邮件发送的付款链接，款项直接进入你的钱包。可单独使用，也可与 WooCommerce Subscriptions 配合使用。每笔付款 1%。"

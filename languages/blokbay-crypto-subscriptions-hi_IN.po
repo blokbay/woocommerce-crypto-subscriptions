@@ -1,0 +1,484 @@
+msgid ""
+msgstr ""
+"Language: hi_IN\n"
+"Project-Id-Version: Blokbay Crypto Subscriptions 1.0.0\n"
+"Report-Msgid-Bugs-To: https://wordpress.org/support/plugin/blokbay-crypto-subscriptions\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"POT-Creation-Date: 2026-12-01 00:00+0000\n"
+"PO-Revision-Date: 2026-12-01 00:00+0000\n"
+"Last-Translator: Blokbay <mail@blokbay.com>\n"
+"Language-Team: Blokbay <mail@blokbay.com>\n"
+"X-Domain: blokbay-crypto-subscriptions\n"
+"Plural-Forms: nplurals=2; plural=(n != 1);\n"
+
+#: blokbay-crypto-subscriptions.php:180
+msgid "Settings"
+msgstr "सेटिंग्स"
+
+#: includes/class-blokbay-subs-account.php:49 includes/class-blokbay-subs-account.php:54 includes/class-blokbay-subs-account.php:65 includes/class-blokbay-subs-store.php:52 includes/class-blokbay-subs-store.php:54
+msgid "Crypto subscriptions"
+msgstr "क्रिप्टो सब्सक्रिप्शन"
+
+#: includes/class-blokbay-subs-account.php:74
+msgid "You have no crypto subscriptions yet."
+msgstr "आपके पास अभी कोई क्रिप्टो सब्सक्रिप्शन नहीं है।"
+
+#: includes/class-blokbay-subs-account.php:78 includes/class-blokbay-subs-account.php:86 includes/class-blokbay-subs-admin.php:37
+msgid "Subscription"
+msgstr "सब्सक्रिप्शन"
+
+#: includes/class-blokbay-subs-account.php:78 includes/class-blokbay-subs-account.php:92 includes/class-blokbay-subs-admin.php:38
+msgid "Status"
+msgstr "स्थिति"
+
+#: includes/class-blokbay-subs-account.php:78 includes/class-blokbay-subs-account.php:93 includes/class-blokbay-subs-admin.php:40
+msgid "Amount"
+msgstr "राशि"
+
+#: includes/class-blokbay-subs-account.php:78 includes/class-blokbay-subs-account.php:94 includes/class-blokbay-subs-admin.php:41
+msgid "Next payment"
+msgstr "अगला पेमेंट"
+
+#: includes/class-blokbay-subs-account.php:78 includes/class-blokbay-subs-account.php:103
+msgid "Actions"
+msgstr "कार्रवाइयाँ"
+
+#. translators: 1: payments made, 2: total number of payments.
+#: includes/class-blokbay-subs-account.php:89 includes/class-blokbay-subs-admin.php:68
+#, php-format
+msgid "Payments: %1$d of %2$d"
+msgstr "पेमेंट: %2$d में से %1$d"
+
+#. translators: %s: date.
+#: includes/class-blokbay-subs-account.php:97
+#, php-format
+msgid "Active until %s"
+msgstr "%s तक सक्रिय"
+
+#: includes/class-blokbay-subs-account.php:105 includes/class-blokbay-subs-account.php:107 includes/class-blokbay-subs-renewals.php:482
+msgid "Pay now"
+msgstr "अभी पेमेंट करें"
+
+#: includes/class-blokbay-subs-account.php:110 includes/class-blokbay-subs-admin.php:98
+msgid "Cancel"
+msgstr "रद्द करें"
+
+#: includes/class-blokbay-subs-account.php:110 includes/class-blokbay-subs-admin.php:98
+msgid "Cancel this subscription?"
+msgstr "यह सब्सक्रिप्शन रद्द करें?"
+
+#: includes/class-blokbay-subs-account.php:147 includes/class-blokbay-subs-account.php:157 includes/class-blokbay-subs-account.php:166 includes/class-blokbay-subs-admin.php:131 includes/class-blokbay-subs-admin.php:170
+msgid "This subscription cannot be changed."
+msgstr "यह सब्सक्रिप्शन बदला नहीं जा सकता।"
+
+#. translators: %s: date.
+#: includes/class-blokbay-subs-account.php:162
+#, php-format
+msgid "Subscription cancelled. It stays active until %s."
+msgstr "सब्सक्रिप्शन रद्द कर दिया गया। यह %s तक सक्रिय रहेगा।"
+
+#: includes/class-blokbay-subs-account.php:164 includes/class-blokbay-subs-admin.php:169
+msgid "Subscription cancelled."
+msgstr "सब्सक्रिप्शन रद्द कर दिया गया।"
+
+#: includes/class-blokbay-subs-admin.php:39
+msgid "Customer"
+msgstr "ग्राहक"
+
+#: includes/class-blokbay-subs-admin.php:42
+msgid "Open renewal"
+msgstr "खुला रिन्यूअल"
+
+#: includes/class-blokbay-subs-admin.php:95
+msgid "Send payment link now"
+msgstr "पेमेंट लिंक अभी भेजें"
+
+#: includes/class-blokbay-subs-admin.php:168
+msgid "Payment link sent to the customer."
+msgstr "पेमेंट लिंक ग्राहक को भेज दिया गया।"
+
+#: includes/class-blokbay-subs-blocks.php:66 includes/class-blokbay-subs-gateway.php:34 includes/class-blokbay-subs-gateway.php:55
+msgid "Pay with crypto"
+msgstr "क्रिप्टो से पेमेंट करें"
+
+#: includes/class-blokbay-subs-gateway.php:24
+msgid "Crypto subscriptions (Blokbay)"
+msgstr "क्रिप्टो सब्सक्रिप्शन (Blokbay)"
+
+#: includes/class-blokbay-subs-gateway.php:25
+msgid "Recurring crypto payments: the customer pays the first period at checkout and every renewal with a payment link sent by email. Funds go straight to your wallet, 1% per payment, no monthly fee."
+msgstr "बार-बार होने वाले क्रिप्टो पेमेंट: ग्राहक पहली अवधि का पेमेंट चेकआउट पर करता है और हर रिन्यूअल का पेमेंट ईमेल से भेजे गए पेमेंट लिंक से। पैसा सीधे आपके वॉलेट में जाता है, हर पेमेंट पर 1%, कोई मासिक शुल्क नहीं।"
+
+#: includes/class-blokbay-subs-gateway.php:35 includes/class-blokbay-subs-gateway.php:60
+msgid "Pay in crypto (USDT, USDC, ETH, BTC or SOL). Renewals are paid with a link sent by email: nothing is charged automatically."
+msgstr "क्रिप्टो में पेमेंट करें (USDT, USDC, ETH, BTC या SOL)। रिन्यूअल का पेमेंट ईमेल से भेजे गए लिंक से होता है: कुछ भी अपने आप चार्ज नहीं होता।"
+
+#: includes/class-blokbay-subs-gateway.php:47
+msgid "Enable"
+msgstr "सक्षम करें"
+
+#: includes/class-blokbay-subs-gateway.php:49
+msgid "Enable crypto subscriptions with Blokbay"
+msgstr "Blokbay के साथ क्रिप्टो सब्सक्रिप्शन सक्षम करें"
+
+#: includes/class-blokbay-subs-gateway.php:53
+msgid "Title"
+msgstr "शीर्षक"
+
+#: includes/class-blokbay-subs-gateway.php:58
+msgid "Description"
+msgstr "विवरण"
+
+#: includes/class-blokbay-subs-gateway.php:63
+msgid "Blokbay account"
+msgstr "Blokbay अकाउंट"
+
+#: includes/class-blokbay-subs-gateway.php:65
+msgid "Leave the three keys empty to use the keys already saved in the Blokbay Crypto Payment Gateway plugin."
+msgstr "Blokbay Crypto Payment Gateway प्लगइन में पहले से सेव की गई कुंजियाँ इस्तेमाल करने के लिए तीनों कुंजियाँ खाली छोड़ दें।"
+
+#: includes/class-blokbay-subs-gateway.php:68
+msgid "Secret key"
+msgstr "सीक्रेट कुंजी"
+
+#: includes/class-blokbay-subs-gateway.php:70
+msgid "sk_live_... from Blokbay, Payments on your site."
+msgstr "sk_live_... Blokbay से, आपकी साइट पर पेमेंट।"
+
+#: includes/class-blokbay-subs-gateway.php:73
+msgid "Public key"
+msgstr "पब्लिक कुंजी"
+
+#: includes/class-blokbay-subs-gateway.php:75
+msgid "pk_live_... (checked on every webhook)."
+msgstr "pk_live_... (हर webhook पर जाँची जाती है)।"
+
+#: includes/class-blokbay-subs-gateway.php:78
+msgid "Webhook signing secret"
+msgstr "Webhook साइनिंग सीक्रेट"
+
+#. translators: 1: webhook address of this plugin, 2: webhook address of the Blokbay Crypto Payment Gateway plugin.
+#: includes/class-blokbay-subs-gateway.php:81
+#, php-format
+msgid "whsec_... In Blokbay set the webhook URL to %1$s. If the Blokbay Crypto Payment Gateway plugin is active, keep its webhook URL (%2$s): renewal payments are read from it too."
+msgstr "whsec_... Blokbay में webhook URL को %1$s पर सेट करें। अगर Blokbay Crypto Payment Gateway प्लगइन सक्रिय है, तो उसका webhook URL (%2$s) रहने दें: रिन्यूअल पेमेंट उससे भी पढ़े जाते हैं।"
+
+#: includes/class-blokbay-subs-gateway.php:84
+msgid "API address"
+msgstr "API पता"
+
+#: includes/class-blokbay-subs-gateway.php:87
+msgid "Leave as it is."
+msgstr "जैसा है वैसा ही छोड़ दें।"
+
+#: includes/class-blokbay-subs-gateway.php:90
+msgid "Renewals"
+msgstr "रिन्यूअल"
+
+#: includes/class-blokbay-subs-gateway.php:92
+msgid "At every renewal a renewal order is created and the customer receives the payment link by email. Unpaid subscriptions are suspended after the grace period and expire later."
+msgstr "हर रिन्यूअल पर एक रिन्यूअल ऑर्डर बनता है और ग्राहक को ईमेल से पेमेंट लिंक मिलता है। बिना पेमेंट वाले सब्सक्रिप्शन ग्रेस पीरियड के बाद निलंबित हो जाते हैं और बाद में समाप्त हो जाते हैं।"
+
+#: includes/class-blokbay-subs-gateway.php:95
+msgid "Send the payment link"
+msgstr "पेमेंट लिंक भेजें"
+
+#: includes/class-blokbay-subs-gateway.php:98
+msgid "Days before the due date."
+msgstr "नियत तारीख से पहले के दिन।"
+
+#: includes/class-blokbay-subs-gateway.php:101
+msgid "Reminders"
+msgstr "रिमाइंडर"
+
+#: includes/class-blokbay-subs-gateway.php:104
+msgid "Days after the due date, separated by commas (0 = on the due date). Leave empty for no reminders."
+msgstr "नियत तारीख के बाद के दिन, कॉमा से अलग करें (0 = नियत तारीख को)। कोई रिमाइंडर न भेजने के लिए खाली छोड़ दें।"
+
+#: includes/class-blokbay-subs-gateway.php:107
+msgid "Grace period"
+msgstr "ग्रेस पीरियड"
+
+#: includes/class-blokbay-subs-gateway.php:110
+msgid "Days after the due date during which an unpaid subscription stays active. Then it is suspended."
+msgstr "नियत तारीख के बाद के दिन, जिनके दौरान बिना पेमेंट वाला सब्सक्रिप्शन सक्रिय रहता है। इसके बाद वह निलंबित हो जाता है।"
+
+#: includes/class-blokbay-subs-gateway.php:113
+msgid "Expiry"
+msgstr "समाप्ति"
+
+#: includes/class-blokbay-subs-gateway.php:116
+msgid "Days after the suspension: if the renewal is still unpaid, the subscription expires and the renewal order is cancelled."
+msgstr "निलंबन के बाद के दिन: अगर रिन्यूअल का पेमेंट तब भी नहीं हुआ, तो सब्सक्रिप्शन समाप्त हो जाता है और रिन्यूअल ऑर्डर रद्द हो जाता है।"
+
+#. translators: 1: store currency, 2: list of accepted currencies.
+#: includes/class-blokbay-subs-gateway.php:277
+#, php-format
+msgid "Blokbay accepts prices in %2$s. This store works in %1$s, so the crypto payment method stays hidden at checkout."
+msgstr "Blokbay %2$s में कीमतें स्वीकार करता है। यह स्टोर %1$s में काम करता है, इसलिए चेकआउट पर क्रिप्टो पेमेंट का तरीका छिपा रहता है।"
+
+#: includes/class-blokbay-subs-gateway.php:281
+msgid "Connect your Blokbay account: until a secret key is saved, the method stays hidden at checkout."
+msgstr "अपना Blokbay अकाउंट कनेक्ट करें: जब तक सीक्रेट कुंजी सेव नहीं होती, चेकआउट पर यह तरीका छिपा रहता है।"
+
+#: includes/class-blokbay-subs-gateway.php:281
+msgid "Create a free account, add your wallet addresses in \"Payments on your site\", then paste the secret key, the public key and the webhook signing secret below. No documents are needed."
+msgstr "मुफ़्त अकाउंट बनाएँ, \"आपकी साइट पर पेमेंट\" में अपने वॉलेट पते जोड़ें, फिर नीचे सीक्रेट कुंजी, पब्लिक कुंजी और webhook साइनिंग सीक्रेट पेस्ट करें। किसी दस्तावेज़ की ज़रूरत नहीं है।"
+
+#: includes/class-blokbay-subs-gateway.php:281
+msgid "Connect your Blokbay account"
+msgstr "अपना Blokbay अकाउंट कनेक्ट करें"
+
+#: includes/class-blokbay-subs-gateway.php:283
+msgid "Using the keys of the Blokbay Crypto Payment Gateway plugin."
+msgstr "Blokbay Crypto Payment Gateway प्लगइन की कुंजियाँ इस्तेमाल की जा रही हैं।"
+
+#: includes/class-blokbay-subs-gateway.php:312
+msgid "The crypto payment could not be created. Please try again or choose another method."
+msgstr "क्रिप्टो पेमेंट नहीं बनाया जा सका। कृपया फिर से कोशिश करें या कोई दूसरा तरीका चुनें।"
+
+#: includes/class-blokbay-subs-gateway.php:315
+msgid "Waiting for the crypto payment (Blokbay)."
+msgstr "क्रिप्टो पेमेंट का इंतज़ार है (Blokbay)।"
+
+#. translators: %s: order number.
+#: includes/class-blokbay-subs-gateway.php:340
+#, php-format
+msgid "Order %s"
+msgstr "ऑर्डर %s"
+
+#: includes/class-blokbay-subs-gateway.php:437
+msgid "Blokbay: amount does not match the order, check it in the Blokbay dashboard."
+msgstr "Blokbay: राशि ऑर्डर से मेल नहीं खाती, इसे Blokbay डैशबोर्ड में जाँचें।"
+
+#. translators: 1: coin (USDT, USDC, ETH, BTC, SOL), 2: network, 3: transaction hash.
+#: includes/class-blokbay-subs-gateway.php:445
+#, php-format
+msgid "Blokbay: paid in %1$s on %2$s. Transaction %3$s"
+msgstr "Blokbay: %1$s में पेमेंट हुआ, तारीख: %2$s। ट्रांज़ैक्शन %3$s"
+
+#: includes/class-blokbay-subs-gateway.php:451
+msgid "Blokbay: the crypto payment was not made in time."
+msgstr "Blokbay: क्रिप्टो पेमेंट समय पर नहीं किया गया।"
+
+#: includes/class-blokbay-subs-product.php:72 includes/class-blokbay-subs-store.php:53
+msgid "Crypto subscription"
+msgstr "क्रिप्टो सब्सक्रिप्शन"
+
+#: includes/class-blokbay-subs-product.php:108
+msgid "Billing period"
+msgstr "बिलिंग अवधि"
+
+#: includes/class-blokbay-subs-product.php:111
+msgid "Every week"
+msgstr "हर हफ़्ते"
+
+#: includes/class-blokbay-subs-product.php:112
+msgid "Every month"
+msgstr "हर महीने"
+
+#: includes/class-blokbay-subs-product.php:113
+msgid "Every year"
+msgstr "हर साल"
+
+#: includes/class-blokbay-subs-product.php:116
+msgid "The regular price is paid at sign-up and then once per period, with a crypto payment link sent by email."
+msgstr "सामान्य कीमत का पेमेंट साइन-अप पर होता है और फिर हर अवधि में एक बार, ईमेल से भेजे गए क्रिप्टो पेमेंट लिंक से।"
+
+#: includes/class-blokbay-subs-product.php:122 includes/class-blokbay-subs-product.php:206
+msgid "Number of payments"
+msgstr "पेमेंट की संख्या"
+
+#: includes/class-blokbay-subs-product.php:125
+msgid "Until cancelled"
+msgstr "रद्द होने तक"
+
+#: includes/class-blokbay-subs-product.php:131
+msgid "Optional. Total number of payments, the first one included. Leave empty for a subscription that runs until it is cancelled."
+msgstr "वैकल्पिक। पहले पेमेंट सहित पेमेंट की कुल संख्या। रद्द होने तक चलने वाले सब्सक्रिप्शन के लिए खाली छोड़ दें।"
+
+#. translators: %d: total number of payments.
+#: includes/class-blokbay-subs-product.php:183
+#, php-format
+msgid "Number of payments: %d"
+msgstr "पेमेंट की संख्या: %d"
+
+#: includes/class-blokbay-subs-product.php:201
+msgid "Renewal"
+msgstr "रिन्यूअल"
+
+#. translators: 1: subscription number, 2: date of the next payment.
+#: includes/class-blokbay-subs-renewals.php:134
+#, php-format
+msgid "Crypto subscription #%1$d started. Next payment: %2$s."
+msgstr "क्रिप्टो सब्सक्रिप्शन #%1$d शुरू हो गया। अगला पेमेंट: %2$s।"
+
+#. translators: 1: subscription number, 2: date of the next payment.
+#: includes/class-blokbay-subs-renewals.php:166
+#, php-format
+msgid "Crypto subscription #%1$d renewed. Next payment: %2$s."
+msgstr "क्रिप्टो सब्सक्रिप्शन #%1$d रिन्यू हो गया। अगला पेमेंट: %2$s।"
+
+#: includes/class-blokbay-subs-renewals.php:225 includes/class-blokbay-subs-wcs.php:126
+msgid "Payment reminder sent to the customer."
+msgstr "पेमेंट रिमाइंडर ग्राहक को भेज दिया गया।"
+
+#: includes/class-blokbay-subs-renewals.php:242
+msgid "Blokbay: renewal not paid, the crypto subscription has expired."
+msgstr "Blokbay: रिन्यूअल का पेमेंट नहीं हुआ, क्रिप्टो सब्सक्रिप्शन समाप्त हो गया।"
+
+#: includes/class-blokbay-subs-renewals.php:266 includes/class-blokbay-subs-renewals.php:419
+msgid "Crypto subscription cancelled: renewal no longer due."
+msgstr "क्रिप्टो सब्सक्रिप्शन रद्द: रिन्यूअल अब देय नहीं है।"
+
+#. translators: %d: subscription number.
+#: includes/class-blokbay-subs-renewals.php:338
+#, php-format
+msgid "Renewal order of crypto subscription #%d. Payment link sent to the customer."
+msgstr "क्रिप्टो सब्सक्रिप्शन #%d का रिन्यूअल ऑर्डर। पेमेंट लिंक ग्राहक को भेज दिया गया।"
+
+#: includes/class-blokbay-subs-renewals.php:376
+msgid "This payment link is not valid."
+msgstr "यह पेमेंट लिंक मान्य नहीं है।"
+
+#: includes/class-blokbay-subs-renewals.php:385
+msgid "The crypto payment could not be created. Please try again in a few minutes."
+msgstr "क्रिप्टो पेमेंट नहीं बनाया जा सका। कृपया कुछ मिनट बाद फिर से कोशिश करें।"
+
+#. translators: %s: product name.
+#: includes/class-blokbay-subs-renewals.php:454
+#, php-format
+msgid "Renewal of your subscription: %s"
+msgstr "आपके सब्सक्रिप्शन का रिन्यूअल: %s"
+
+#. translators: %s: product name.
+#: includes/class-blokbay-subs-renewals.php:455
+msgid "Your subscription renews soon"
+msgstr "आपका सब्सक्रिप्शन जल्द रिन्यू होगा"
+
+#. translators: 1: product name, 2: due date, 3: amount.
+#: includes/class-blokbay-subs-renewals.php:457
+#, php-format
+msgid "Your subscription to %1$s renews on %2$s. Amount: %3$s. Pay with the button below in USDT, USDC or another coin, from your wallet or an exchange. Nothing is charged automatically."
+msgstr "%1$s का आपका सब्सक्रिप्शन %2$s को रिन्यू होगा। राशि: %3$s। नीचे दिए बटन से USDT, USDC या किसी दूसरे कॉइन में, अपने वॉलेट या किसी एक्सचेंज से पेमेंट करें। कुछ भी अपने आप चार्ज नहीं होता।"
+
+#. translators: %s: product name.
+#: includes/class-blokbay-subs-renewals.php:461
+#, php-format
+msgid "Reminder: renewal of %s to pay"
+msgstr "रिमाइंडर: %s के रिन्यूअल का पेमेंट बाकी है"
+
+#. translators: %s: product name.
+#: includes/class-blokbay-subs-renewals.php:462
+msgid "Your renewal is waiting for payment"
+msgstr "आपका रिन्यूअल पेमेंट का इंतज़ार कर रहा है"
+
+#. translators: 1: product name, 2: due date, 3: amount, 4: last day before the suspension.
+#: includes/class-blokbay-subs-renewals.php:464
+#, php-format
+msgid "The renewal of %1$s was due on %2$s and has not been paid yet. Amount: %3$s. Pay by %4$s to keep your subscription active."
+msgstr "%1$s का रिन्यूअल %2$s को देय था और अभी तक उसका पेमेंट नहीं हुआ है। राशि: %3$s। अपना सब्सक्रिप्शन सक्रिय रखने के लिए %4$s तक पेमेंट करें।"
+
+#. translators: %s: product name.
+#: includes/class-blokbay-subs-renewals.php:468
+#, php-format
+msgid "Your subscription is suspended: %s"
+msgstr "आपका सब्सक्रिप्शन निलंबित है: %s"
+
+#. translators: %s: product name.
+#: includes/class-blokbay-subs-renewals.php:469
+msgid "Subscription suspended"
+msgstr "सब्सक्रिप्शन निलंबित"
+
+#. translators: 1: product name, 2: expiry date.
+#: includes/class-blokbay-subs-renewals.php:471
+#, php-format
+msgid "We have not received the renewal payment, so your subscription to %1$s is suspended. Pay now to reactivate it at once. Without payment it expires on %2$s."
+msgstr "हमें रिन्यूअल का पेमेंट नहीं मिला, इसलिए %1$s का आपका सब्सक्रिप्शन निलंबित है। इसे तुरंत फिर से सक्रिय करने के लिए अभी पेमेंट करें। पेमेंट के बिना यह %2$s को समाप्त हो जाएगा।"
+
+#. translators: %s: product name.
+#: includes/class-blokbay-subs-renewals.php:475
+#, php-format
+msgid "Your subscription has expired: %s"
+msgstr "आपका सब्सक्रिप्शन समाप्त हो गया है: %s"
+
+#. translators: %s: product name.
+#: includes/class-blokbay-subs-renewals.php:476
+msgid "Subscription expired"
+msgstr "सब्सक्रिप्शन समाप्त"
+
+#. translators: %s: product name.
+#: includes/class-blokbay-subs-renewals.php:478
+#, php-format
+msgid "Your subscription to %s has expired because the renewal was not paid. You can subscribe again from the store at any time."
+msgstr "%s का आपका सब्सक्रिप्शन समाप्त हो गया है क्योंकि रिन्यूअल का पेमेंट नहीं हुआ। आप कभी भी स्टोर से फिर से सब्सक्राइब कर सकते हैं।"
+
+#: includes/class-blokbay-subs-renewals.php:485
+msgid "You can see and cancel your subscriptions in your account:"
+msgstr "आप अपने अकाउंट में अपने सब्सक्रिप्शन देख और रद्द कर सकते हैं:"
+
+#: includes/class-blokbay-subs-store.php:55
+msgid "No crypto subscriptions yet."
+msgstr "अभी कोई क्रिप्टो सब्सक्रिप्शन नहीं है।"
+
+#: includes/class-blokbay-subs-store.php:214
+msgid "Pending"
+msgstr "लंबित"
+
+#: includes/class-blokbay-subs-store.php:215
+msgid "Active"
+msgstr "सक्रिय"
+
+#: includes/class-blokbay-subs-store.php:216
+msgid "Suspended"
+msgstr "निलंबित"
+
+#: includes/class-blokbay-subs-store.php:217
+msgid "Pending cancellation"
+msgstr "रद्द होना लंबित"
+
+#: includes/class-blokbay-subs-store.php:218
+msgid "Cancelled"
+msgstr "रद्द"
+
+#: includes/class-blokbay-subs-store.php:219
+msgid "Expired"
+msgstr "समाप्त"
+
+#: includes/class-blokbay-subs-store.php:220
+msgid "Ended"
+msgstr "पूरा हुआ"
+
+#: includes/class-blokbay-subs-store.php:243
+msgid "every week"
+msgstr "हर हफ़्ते"
+
+#: includes/class-blokbay-subs-store.php:244
+msgid "every month"
+msgstr "हर महीने"
+
+#: includes/class-blokbay-subs-store.php:245
+msgid "every year"
+msgstr "हर साल"
+
+#. translators: 1: amount, 2: billing period ("every month").
+#: includes/class-blokbay-subs-store.php:259
+#, php-format
+msgid "%1$s %2$s"
+msgstr "%1$s %2$s"
+
+#: includes/class-blokbay-subs-wcs.php:85
+msgid "Blokbay: payment link sent to the customer."
+msgstr "Blokbay: पेमेंट लिंक ग्राहक को भेज दिया गया।"
+
+#. Plugin Name of the plugin
+#: blokbay-crypto-subscriptions.php
+msgid "Blokbay Crypto Subscriptions for WooCommerce – USDT, USDC Recurring Payments"
+msgstr "Blokbay WooCommerce के लिए क्रिप्टो सब्सक्रिप्शन – USDT, USDC रिकरिंग पेमेंट"
+
+#. Description of the plugin
+#: blokbay-crypto-subscriptions.php
+msgid "Crypto subscriptions and recurring crypto payments for WooCommerce: weekly, monthly or yearly plans paid in USDT, USDC, ETH, BTC or SOL. Every renewal is a payment link sent by email, paid straight to your wallet. Works alone or with WooCommerce Subscriptions. 1% per payment."
+msgstr "WooCommerce के लिए क्रिप्टो सब्सक्रिप्शन और बार-बार होने वाले क्रिप्टो पेमेंट: USDT, USDC, ETH, BTC या SOL में पेमेंट होने वाले साप्ताहिक, मासिक या वार्षिक प्लान। हर रिन्यूअल ईमेल से भेजा गया एक पेमेंट लिंक है, जिसका पेमेंट सीधे आपके वॉलेट में होता है। अकेले या WooCommerce Subscriptions के साथ काम करता है। हर पेमेंट पर 1%।"

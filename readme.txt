@@ -1,0 +1,131 @@
+=== Blokbay Crypto Subscriptions for WooCommerce – USDT, USDC Recurring Payments ===
+Contributors: blokbay
+Tags: crypto subscriptions, recurring payments, usdt, usdc, woocommerce subscriptions
+Requires at least: 6.6
+Tested up to: 7.1
+Requires PHP: 7.4
+Requires Plugins: woocommerce
+Stable tag: 1.0.0
+License: GPLv2 or later
+License URI: https://www.gnu.org/licenses/gpl-2.0.html
+
+Crypto subscriptions for WooCommerce: weekly, monthly or yearly plans paid in USDT, USDC, ETH, BTC or SOL, straight to your wallet. 1% fee.
+
+== Description ==
+
+Blokbay Crypto Subscriptions adds recurring crypto payments to WooCommerce. Sell weekly, monthly or yearly plans, memberships, boxes or services and get paid in stablecoins (USDT and USDC), ETH, Bitcoin or SOL. Every payment goes from your customer directly to your own wallet.
+
+= How renewals work =
+
+Crypto wallets cannot be charged automatically, and this plugin never tries to. Every renewal is an invoice:
+
+1. A few days before the due date the plugin creates the renewal order and emails the customer a "Pay now" link.
+2. The customer pays on the Blokbay payment page, from a connected wallet or by address and QR code from any wallet or exchange.
+3. When the payment is confirmed (signed webhook), the order is marked as paid and the subscription is renewed for one more period.
+4. If the renewal is not paid, the plugin sends reminders, suspends the subscription after the grace period and lets it expire later. A suspended customer can pay at any time and is reactivated at once.
+
+You choose when the payment link is sent, the reminder days, the grace period and the expiry.
+
+= Two ways to use it =
+
+* **On its own**: create a product of type "Crypto subscription", set the price, the billing period (week, month or year) and, if you want, the number of payments. No other subscription plugin is needed.
+* **With WooCommerce Subscriptions**: the payment method appears for subscription products, and at each renewal the customer receives the Blokbay payment link by email (with the same reminders). WooCommerce Subscriptions keeps managing the subscription statuses.
+
+= Funds go directly to your wallet =
+
+Blokbay never holds your money: there is no balance to withdraw and nothing that can be frozen. Each payment is split when the buyer pays and your share arrives in your wallet straight away.
+
+= Simple pricing =
+
+* 1% of each payment, withheld automatically: you receive 99%.
+* No monthly fee, no setup fee.
+* No documents to send: open your Blokbay account with your email, add your wallet address and paste your keys.
+
+= Features =
+
+* Product type "Crypto subscription": weekly, monthly or yearly billing, optional number of payments. Month-end dates are kept (31 January, 28 February, 31 March...).
+* "Crypto subscriptions" page in the customer account, with "Pay now" and "Cancel". A cancelled subscription stays active until the end of the period already paid.
+* List of subscriptions under WooCommerce, with "Send payment link now" and "Cancel".
+* Renewal emails, reminders, suspension and expiry emails, in the customer's language (16 languages included).
+* Signed webhooks (HMAC SHA-256), with a status check through the API if a webhook is late.
+* Uses the keys of the Blokbay Crypto Payment Gateway plugin if it is already installed, and reads renewal payments from its webhook address.
+* Classic checkout, Cart and Checkout blocks, High-Performance Order Storage (HPOS).
+
+= Requirements =
+
+* Store currency: USD, EUR, GBP, CHF, JPY, CAD, AUD, SGD, HKD or AED. The customer pays in crypto at the current exchange rate.
+* A Blokbay account (free) and a wallet address for each coin you want to accept.
+* WordPress cron running (the renewal check runs every hour).
+
+You remain the seller: you are responsible for your store, your products and your obligations towards your customers, including taxes and invoices.
+
+== External services ==
+
+This plugin connects to the Blokbay payments service (https://blokbay.com), which is needed to create and confirm crypto payments.
+
+What is sent and when:
+
+* When a customer pays an order with this method (at checkout, or with the "Pay now" link of a renewal), the plugin sends to `https://blokbay.com/api/v1/payments`, with your secret key: the order total in the store currency, the currency, the order number, a description ("Order 123"), the billing email of the customer, the address of the order received page and of the cancel or account page, and an `Idempotency-Key` header built from the order id, the order key and the amount. The customer is then redirected to the Blokbay payment page.
+* When the customer returns to the order received page, and once an hour for open renewal orders, the plugin asks `https://blokbay.com/api/v1/payments/<payment id>` for the payment status (no customer data is sent).
+* Blokbay sends signed webhook requests to your store (`https://your-store/?wc-api=blokbay_subs`, or the address of the Blokbay Crypto Payment Gateway plugin) when a payment is paid or expires. The plugin only reads them.
+
+Renewal emails are sent by your own store through WordPress. No data is sent to any other service, and the plugin does not collect usage statistics.
+
+* Terms of service: https://blokbay.com/terms
+* Privacy policy: https://blokbay.com/privacy
+* API documentation: https://blokbay.com/docs/api
+
+== Installation ==
+
+1. Install and activate the plugin. WooCommerce must be active.
+2. In your Blokbay dashboard (https://blokbay.com/dashboard/gateway, "Payments on your site") add your wallet addresses and create your keys.
+3. In WooCommerce > Settings > Payments > Crypto subscriptions (Blokbay): paste the secret key, the public key and the webhook signing secret (or leave them empty to use the keys of the Blokbay Crypto Payment Gateway plugin), choose the renewal settings and enable the method.
+4. In the Blokbay dashboard set the webhook URL shown in the settings and press "Send a test event".
+5. Create a product, choose "Crypto subscription" as product type, set the price and the billing period.
+
+== Frequently Asked Questions ==
+
+= Are renewals charged automatically? =
+
+No. A crypto wallet cannot be charged without the owner, so every renewal is a payment link sent by email. The customer pays it in a minute from their wallet or exchange. This also means no surprise charges for your customers.
+
+= What happens if a customer does not pay? =
+
+Reminders are sent on the days you choose. After the grace period (7 days by default) the subscription is suspended; after the expiry period (14 more days by default) it expires and the renewal order is cancelled. The customer can pay while suspended and the subscription is reactivated at once.
+
+= Does Blokbay hold my money? =
+
+No. Your share goes from the customer to your wallet when the customer pays. Blokbay only withholds its 1% fee.
+
+= Can I accept USDT and USDC subscriptions? =
+
+Yes. USDT and USDC are accepted on Ethereum, BNB Smart Chain, Arbitrum, Polygon and Solana, and USDC also on Base. Stablecoins keep the value of the plan in US dollars.
+
+= Do I need WooCommerce Subscriptions? =
+
+No. The plugin has its own subscription product type. If WooCommerce Subscriptions is installed, the plugin also works as a payment method for its renewals.
+
+= Can customers cancel? =
+
+Yes, from the "Crypto subscriptions" page of their account. The subscription stays active until the end of the period already paid, and no further payment link is sent.
+
+= Can I use the Blokbay Crypto Payment Gateway plugin at the same time? =
+
+Yes. Leave the keys empty in this plugin to use the same keys, and keep the webhook URL of the gateway plugin in your Blokbay dashboard: renewal payments are read from it too.
+
+== Screenshots ==
+
+1. Product type "Crypto subscription" with billing period and number of payments.
+2. Renewal settings: payment link, reminders, grace period, expiry.
+3. "Crypto subscriptions" page in the customer account.
+4. Renewal email with the "Pay now" button.
+
+== Changelog ==
+
+= 1.0.0 =
+* First release: product type "Crypto subscription", renewal orders with payment link by email, reminders, grace period, suspension and expiry, customer account page, WooCommerce Subscriptions support, 16 languages.
+
+== Upgrade Notice ==
+
+= 1.0.0 =
+First release.

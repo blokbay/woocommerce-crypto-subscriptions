@@ -1,0 +1,484 @@
+msgid ""
+msgstr ""
+"Language: tr_TR\n"
+"Project-Id-Version: Blokbay Crypto Subscriptions 1.0.0\n"
+"Report-Msgid-Bugs-To: https://wordpress.org/support/plugin/blokbay-crypto-subscriptions\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"POT-Creation-Date: 2026-12-01 00:00+0000\n"
+"PO-Revision-Date: 2026-12-01 00:00+0000\n"
+"Last-Translator: Blokbay <mail@blokbay.com>\n"
+"Language-Team: Blokbay <mail@blokbay.com>\n"
+"X-Domain: blokbay-crypto-subscriptions\n"
+"Plural-Forms: nplurals=2; plural=(n > 1);\n"
+
+#: blokbay-crypto-subscriptions.php:180
+msgid "Settings"
+msgstr "Ayarlar"
+
+#: includes/class-blokbay-subs-account.php:49 includes/class-blokbay-subs-account.php:54 includes/class-blokbay-subs-account.php:65 includes/class-blokbay-subs-store.php:52 includes/class-blokbay-subs-store.php:54
+msgid "Crypto subscriptions"
+msgstr "Kripto abonelikler"
+
+#: includes/class-blokbay-subs-account.php:74
+msgid "You have no crypto subscriptions yet."
+msgstr "Henüz kripto aboneliğin yok."
+
+#: includes/class-blokbay-subs-account.php:78 includes/class-blokbay-subs-account.php:86 includes/class-blokbay-subs-admin.php:37
+msgid "Subscription"
+msgstr "Abonelik"
+
+#: includes/class-blokbay-subs-account.php:78 includes/class-blokbay-subs-account.php:92 includes/class-blokbay-subs-admin.php:38
+msgid "Status"
+msgstr "Durum"
+
+#: includes/class-blokbay-subs-account.php:78 includes/class-blokbay-subs-account.php:93 includes/class-blokbay-subs-admin.php:40
+msgid "Amount"
+msgstr "Tutar"
+
+#: includes/class-blokbay-subs-account.php:78 includes/class-blokbay-subs-account.php:94 includes/class-blokbay-subs-admin.php:41
+msgid "Next payment"
+msgstr "Sonraki ödeme"
+
+#: includes/class-blokbay-subs-account.php:78 includes/class-blokbay-subs-account.php:103
+msgid "Actions"
+msgstr "İşlemler"
+
+#. translators: 1: payments made, 2: total number of payments.
+#: includes/class-blokbay-subs-account.php:89 includes/class-blokbay-subs-admin.php:68
+#, php-format
+msgid "Payments: %1$d of %2$d"
+msgstr "Ödemeler: %1$d / %2$d"
+
+#. translators: %s: date.
+#: includes/class-blokbay-subs-account.php:97
+#, php-format
+msgid "Active until %s"
+msgstr "%s tarihine kadar aktif"
+
+#: includes/class-blokbay-subs-account.php:105 includes/class-blokbay-subs-account.php:107 includes/class-blokbay-subs-renewals.php:482
+msgid "Pay now"
+msgstr "Şimdi öde"
+
+#: includes/class-blokbay-subs-account.php:110 includes/class-blokbay-subs-admin.php:98
+msgid "Cancel"
+msgstr "İptal et"
+
+#: includes/class-blokbay-subs-account.php:110 includes/class-blokbay-subs-admin.php:98
+msgid "Cancel this subscription?"
+msgstr "Bu abonelik iptal edilsin mi?"
+
+#: includes/class-blokbay-subs-account.php:147 includes/class-blokbay-subs-account.php:157 includes/class-blokbay-subs-account.php:166 includes/class-blokbay-subs-admin.php:131 includes/class-blokbay-subs-admin.php:170
+msgid "This subscription cannot be changed."
+msgstr "Bu abonelik değiştirilemez."
+
+#. translators: %s: date.
+#: includes/class-blokbay-subs-account.php:162
+#, php-format
+msgid "Subscription cancelled. It stays active until %s."
+msgstr "Abonelik iptal edildi. %s tarihine kadar aktif kalır."
+
+#: includes/class-blokbay-subs-account.php:164 includes/class-blokbay-subs-admin.php:169
+msgid "Subscription cancelled."
+msgstr "Abonelik iptal edildi."
+
+#: includes/class-blokbay-subs-admin.php:39
+msgid "Customer"
+msgstr "Müşteri"
+
+#: includes/class-blokbay-subs-admin.php:42
+msgid "Open renewal"
+msgstr "Açık yenileme"
+
+#: includes/class-blokbay-subs-admin.php:95
+msgid "Send payment link now"
+msgstr "Ödeme bağlantısını şimdi gönder"
+
+#: includes/class-blokbay-subs-admin.php:168
+msgid "Payment link sent to the customer."
+msgstr "Ödeme bağlantısı müşteriye gönderildi."
+
+#: includes/class-blokbay-subs-blocks.php:66 includes/class-blokbay-subs-gateway.php:34 includes/class-blokbay-subs-gateway.php:55
+msgid "Pay with crypto"
+msgstr "Kripto ile öde"
+
+#: includes/class-blokbay-subs-gateway.php:24
+msgid "Crypto subscriptions (Blokbay)"
+msgstr "Kripto abonelikler (Blokbay)"
+
+#: includes/class-blokbay-subs-gateway.php:25
+msgid "Recurring crypto payments: the customer pays the first period at checkout and every renewal with a payment link sent by email. Funds go straight to your wallet, 1% per payment, no monthly fee."
+msgstr "Tekrarlayan kripto ödemeleri: müşteri ilk dönemi ödeme adımında, her yenilemeyi ise e-postayla gönderilen bir ödeme bağlantısıyla öder. Para doğrudan cüzdanına gelir; ödeme başına 1%, aylık ücret yok."
+
+#: includes/class-blokbay-subs-gateway.php:35 includes/class-blokbay-subs-gateway.php:60
+msgid "Pay in crypto (USDT, USDC, ETH, BTC or SOL). Renewals are paid with a link sent by email: nothing is charged automatically."
+msgstr "Kripto ile öde (USDT, USDC, ETH, BTC veya SOL). Yenilemeler e-postayla gönderilen bir bağlantıyla ödenir: hiçbir şey otomatik olarak tahsil edilmez."
+
+#: includes/class-blokbay-subs-gateway.php:47
+msgid "Enable"
+msgstr "Etkinleştir"
+
+#: includes/class-blokbay-subs-gateway.php:49
+msgid "Enable crypto subscriptions with Blokbay"
+msgstr "Blokbay ile kripto abonelikleri etkinleştir"
+
+#: includes/class-blokbay-subs-gateway.php:53
+msgid "Title"
+msgstr "Başlık"
+
+#: includes/class-blokbay-subs-gateway.php:58
+msgid "Description"
+msgstr "Açıklama"
+
+#: includes/class-blokbay-subs-gateway.php:63
+msgid "Blokbay account"
+msgstr "Blokbay hesabı"
+
+#: includes/class-blokbay-subs-gateway.php:65
+msgid "Leave the three keys empty to use the keys already saved in the Blokbay Crypto Payment Gateway plugin."
+msgstr "Blokbay Crypto Payment Gateway eklentisinde kayıtlı anahtarları kullanmak için üç anahtarı boş bırak."
+
+#: includes/class-blokbay-subs-gateway.php:68
+msgid "Secret key"
+msgstr "Gizli anahtar"
+
+#: includes/class-blokbay-subs-gateway.php:70
+msgid "sk_live_... from Blokbay, Payments on your site."
+msgstr "sk_live_... Blokbay'den, Sitende ödemeler."
+
+#: includes/class-blokbay-subs-gateway.php:73
+msgid "Public key"
+msgstr "Açık anahtar"
+
+#: includes/class-blokbay-subs-gateway.php:75
+msgid "pk_live_... (checked on every webhook)."
+msgstr "pk_live_... (her webhook'ta kontrol edilir)."
+
+#: includes/class-blokbay-subs-gateway.php:78
+msgid "Webhook signing secret"
+msgstr "Webhook imza sırrı"
+
+#. translators: 1: webhook address of this plugin, 2: webhook address of the Blokbay Crypto Payment Gateway plugin.
+#: includes/class-blokbay-subs-gateway.php:81
+#, php-format
+msgid "whsec_... In Blokbay set the webhook URL to %1$s. If the Blokbay Crypto Payment Gateway plugin is active, keep its webhook URL (%2$s): renewal payments are read from it too."
+msgstr "whsec_... Blokbay'de webhook URL'sini %1$s olarak ayarla. Blokbay Crypto Payment Gateway eklentisi aktifse onun webhook URL'sini (%2$s) koru: yenileme ödemeleri oradan da okunur."
+
+#: includes/class-blokbay-subs-gateway.php:84
+msgid "API address"
+msgstr "API adresi"
+
+#: includes/class-blokbay-subs-gateway.php:87
+msgid "Leave as it is."
+msgstr "Olduğu gibi bırak."
+
+#: includes/class-blokbay-subs-gateway.php:90
+msgid "Renewals"
+msgstr "Yenilemeler"
+
+#: includes/class-blokbay-subs-gateway.php:92
+msgid "At every renewal a renewal order is created and the customer receives the payment link by email. Unpaid subscriptions are suspended after the grace period and expire later."
+msgstr "Her yenilemede bir yenileme siparişi oluşturulur ve müşteri ödeme bağlantısını e-postayla alır. Ödenmeyen abonelikler ek süreden sonra askıya alınır ve daha sonra sona erer."
+
+#: includes/class-blokbay-subs-gateway.php:95
+msgid "Send the payment link"
+msgstr "Ödeme bağlantısını gönder"
+
+#: includes/class-blokbay-subs-gateway.php:98
+msgid "Days before the due date."
+msgstr "Vade tarihinden önceki gün sayısı."
+
+#: includes/class-blokbay-subs-gateway.php:101
+msgid "Reminders"
+msgstr "Hatırlatmalar"
+
+#: includes/class-blokbay-subs-gateway.php:104
+msgid "Days after the due date, separated by commas (0 = on the due date). Leave empty for no reminders."
+msgstr "Vade tarihinden sonraki günler, virgülle ayrılmış (0 = vade gününde). Hatırlatma istemiyorsan boş bırak."
+
+#: includes/class-blokbay-subs-gateway.php:107
+msgid "Grace period"
+msgstr "Ek süre"
+
+#: includes/class-blokbay-subs-gateway.php:110
+msgid "Days after the due date during which an unpaid subscription stays active. Then it is suspended."
+msgstr "Vade tarihinden sonra ödenmemiş bir aboneliğin aktif kaldığı gün sayısı. Ardından askıya alınır."
+
+#: includes/class-blokbay-subs-gateway.php:113
+msgid "Expiry"
+msgstr "Sona erme"
+
+#: includes/class-blokbay-subs-gateway.php:116
+msgid "Days after the suspension: if the renewal is still unpaid, the subscription expires and the renewal order is cancelled."
+msgstr "Askıya almadan sonraki gün sayısı: yenileme hâlâ ödenmemişse abonelik sona erer ve yenileme siparişi iptal edilir."
+
+#. translators: 1: store currency, 2: list of accepted currencies.
+#: includes/class-blokbay-subs-gateway.php:277
+#, php-format
+msgid "Blokbay accepts prices in %2$s. This store works in %1$s, so the crypto payment method stays hidden at checkout."
+msgstr "Blokbay fiyatları %2$s olarak kabul eder. Bu mağaza %1$s ile çalışıyor, bu yüzden kripto ödeme yöntemi ödeme sayfasında gizli kalır."
+
+#: includes/class-blokbay-subs-gateway.php:281
+msgid "Connect your Blokbay account: until a secret key is saved, the method stays hidden at checkout."
+msgstr "Blokbay hesabını bağla: bir gizli anahtar kaydedilene kadar yöntem ödeme sayfasında gizli kalır."
+
+#: includes/class-blokbay-subs-gateway.php:281
+msgid "Create a free account, add your wallet addresses in \"Payments on your site\", then paste the secret key, the public key and the webhook signing secret below. No documents are needed."
+msgstr "Ücretsiz bir hesap oluştur, cüzdan adreslerini \"Sitende ödemeler\" bölümüne ekle, ardından gizli anahtarı, açık anahtarı ve webhook imza sırrını aşağıya yapıştır. Hiçbir belge gerekmez."
+
+#: includes/class-blokbay-subs-gateway.php:281
+msgid "Connect your Blokbay account"
+msgstr "Blokbay hesabını bağla"
+
+#: includes/class-blokbay-subs-gateway.php:283
+msgid "Using the keys of the Blokbay Crypto Payment Gateway plugin."
+msgstr "Blokbay Crypto Payment Gateway eklentisinin anahtarları kullanılıyor."
+
+#: includes/class-blokbay-subs-gateway.php:312
+msgid "The crypto payment could not be created. Please try again or choose another method."
+msgstr "Kripto ödeme oluşturulamadı. Lütfen tekrar dene veya başka bir yöntem seç."
+
+#: includes/class-blokbay-subs-gateway.php:315
+msgid "Waiting for the crypto payment (Blokbay)."
+msgstr "Kripto ödeme bekleniyor (Blokbay)."
+
+#. translators: %s: order number.
+#: includes/class-blokbay-subs-gateway.php:340
+#, php-format
+msgid "Order %s"
+msgstr "Sipariş %s"
+
+#: includes/class-blokbay-subs-gateway.php:437
+msgid "Blokbay: amount does not match the order, check it in the Blokbay dashboard."
+msgstr "Blokbay: tutar siparişle eşleşmiyor, Blokbay panelinden kontrol et."
+
+#. translators: 1: coin (USDT, USDC, ETH, BTC, SOL), 2: network, 3: transaction hash.
+#: includes/class-blokbay-subs-gateway.php:445
+#, php-format
+msgid "Blokbay: paid in %1$s on %2$s. Transaction %3$s"
+msgstr "Blokbay: %1$s ile ödendi, tarih: %2$s. İşlem %3$s"
+
+#: includes/class-blokbay-subs-gateway.php:451
+msgid "Blokbay: the crypto payment was not made in time."
+msgstr "Blokbay: kripto ödeme zamanında yapılmadı."
+
+#: includes/class-blokbay-subs-product.php:72 includes/class-blokbay-subs-store.php:53
+msgid "Crypto subscription"
+msgstr "Kripto abonelik"
+
+#: includes/class-blokbay-subs-product.php:108
+msgid "Billing period"
+msgstr "Faturalama dönemi"
+
+#: includes/class-blokbay-subs-product.php:111
+msgid "Every week"
+msgstr "Her hafta"
+
+#: includes/class-blokbay-subs-product.php:112
+msgid "Every month"
+msgstr "Her ay"
+
+#: includes/class-blokbay-subs-product.php:113
+msgid "Every year"
+msgstr "Her yıl"
+
+#: includes/class-blokbay-subs-product.php:116
+msgid "The regular price is paid at sign-up and then once per period, with a crypto payment link sent by email."
+msgstr "Normal fiyat kayıt sırasında, ardından her dönem bir kez, e-postayla gönderilen bir kripto ödeme bağlantısıyla ödenir."
+
+#: includes/class-blokbay-subs-product.php:122 includes/class-blokbay-subs-product.php:206
+msgid "Number of payments"
+msgstr "Ödeme sayısı"
+
+#: includes/class-blokbay-subs-product.php:125
+msgid "Until cancelled"
+msgstr "İptal edilene kadar"
+
+#: includes/class-blokbay-subs-product.php:131
+msgid "Optional. Total number of payments, the first one included. Leave empty for a subscription that runs until it is cancelled."
+msgstr "İsteğe bağlı. İlki dahil toplam ödeme sayısı. İptal edilene kadar süren bir abonelik için boş bırak."
+
+#. translators: %d: total number of payments.
+#: includes/class-blokbay-subs-product.php:183
+#, php-format
+msgid "Number of payments: %d"
+msgstr "Ödeme sayısı: %d"
+
+#: includes/class-blokbay-subs-product.php:201
+msgid "Renewal"
+msgstr "Yenileme"
+
+#. translators: 1: subscription number, 2: date of the next payment.
+#: includes/class-blokbay-subs-renewals.php:134
+#, php-format
+msgid "Crypto subscription #%1$d started. Next payment: %2$s."
+msgstr "Kripto abonelik #%1$d başladı. Sonraki ödeme: %2$s."
+
+#. translators: 1: subscription number, 2: date of the next payment.
+#: includes/class-blokbay-subs-renewals.php:166
+#, php-format
+msgid "Crypto subscription #%1$d renewed. Next payment: %2$s."
+msgstr "Kripto abonelik #%1$d yenilendi. Sonraki ödeme: %2$s."
+
+#: includes/class-blokbay-subs-renewals.php:225 includes/class-blokbay-subs-wcs.php:126
+msgid "Payment reminder sent to the customer."
+msgstr "Ödeme hatırlatması müşteriye gönderildi."
+
+#: includes/class-blokbay-subs-renewals.php:242
+msgid "Blokbay: renewal not paid, the crypto subscription has expired."
+msgstr "Blokbay: yenileme ödenmedi, kripto aboneliğin süresi doldu."
+
+#: includes/class-blokbay-subs-renewals.php:266 includes/class-blokbay-subs-renewals.php:419
+msgid "Crypto subscription cancelled: renewal no longer due."
+msgstr "Kripto abonelik iptal edildi: yenileme artık gerekli değil."
+
+#. translators: %d: subscription number.
+#: includes/class-blokbay-subs-renewals.php:338
+#, php-format
+msgid "Renewal order of crypto subscription #%d. Payment link sent to the customer."
+msgstr "Kripto abonelik #%d yenileme siparişi. Ödeme bağlantısı müşteriye gönderildi."
+
+#: includes/class-blokbay-subs-renewals.php:376
+msgid "This payment link is not valid."
+msgstr "Bu ödeme bağlantısı geçerli değil."
+
+#: includes/class-blokbay-subs-renewals.php:385
+msgid "The crypto payment could not be created. Please try again in a few minutes."
+msgstr "Kripto ödeme oluşturulamadı. Lütfen birkaç dakika sonra tekrar dene."
+
+#. translators: %s: product name.
+#: includes/class-blokbay-subs-renewals.php:454
+#, php-format
+msgid "Renewal of your subscription: %s"
+msgstr "Aboneliğinin yenilenmesi: %s"
+
+#. translators: %s: product name.
+#: includes/class-blokbay-subs-renewals.php:455
+msgid "Your subscription renews soon"
+msgstr "Aboneliğin yakında yenileniyor"
+
+#. translators: 1: product name, 2: due date, 3: amount.
+#: includes/class-blokbay-subs-renewals.php:457
+#, php-format
+msgid "Your subscription to %1$s renews on %2$s. Amount: %3$s. Pay with the button below in USDT, USDC or another coin, from your wallet or an exchange. Nothing is charged automatically."
+msgstr "%1$s aboneliğin %2$s tarihinde yenileniyor. Tutar: %3$s. Aşağıdaki düğmeyle USDT, USDC veya başka bir coin ile, cüzdanından ya da bir borsadan öde. Hiçbir şey otomatik olarak tahsil edilmez."
+
+#. translators: %s: product name.
+#: includes/class-blokbay-subs-renewals.php:461
+#, php-format
+msgid "Reminder: renewal of %s to pay"
+msgstr "Hatırlatma: %s yenilemesi ödenmeyi bekliyor"
+
+#. translators: %s: product name.
+#: includes/class-blokbay-subs-renewals.php:462
+msgid "Your renewal is waiting for payment"
+msgstr "Yenilemen ödeme bekliyor"
+
+#. translators: 1: product name, 2: due date, 3: amount, 4: last day before the suspension.
+#: includes/class-blokbay-subs-renewals.php:464
+#, php-format
+msgid "The renewal of %1$s was due on %2$s and has not been paid yet. Amount: %3$s. Pay by %4$s to keep your subscription active."
+msgstr "%1$s yenilemesinin son ödeme tarihi %2$s idi ve henüz ödenmedi. Tutar: %3$s. Aboneliğini aktif tutmak için %4$s tarihine kadar öde."
+
+#. translators: %s: product name.
+#: includes/class-blokbay-subs-renewals.php:468
+#, php-format
+msgid "Your subscription is suspended: %s"
+msgstr "Aboneliğin askıya alındı: %s"
+
+#. translators: %s: product name.
+#: includes/class-blokbay-subs-renewals.php:469
+msgid "Subscription suspended"
+msgstr "Abonelik askıya alındı"
+
+#. translators: 1: product name, 2: expiry date.
+#: includes/class-blokbay-subs-renewals.php:471
+#, php-format
+msgid "We have not received the renewal payment, so your subscription to %1$s is suspended. Pay now to reactivate it at once. Without payment it expires on %2$s."
+msgstr "Yenileme ödemesini almadık, bu yüzden %1$s aboneliğin askıya alındı. Hemen yeniden etkinleştirmek için şimdi öde. Ödeme yapılmazsa %2$s tarihinde sona erer."
+
+#. translators: %s: product name.
+#: includes/class-blokbay-subs-renewals.php:475
+#, php-format
+msgid "Your subscription has expired: %s"
+msgstr "Aboneliğinin süresi doldu: %s"
+
+#. translators: %s: product name.
+#: includes/class-blokbay-subs-renewals.php:476
+msgid "Subscription expired"
+msgstr "Abonelik sona erdi"
+
+#. translators: %s: product name.
+#: includes/class-blokbay-subs-renewals.php:478
+#, php-format
+msgid "Your subscription to %s has expired because the renewal was not paid. You can subscribe again from the store at any time."
+msgstr "Yenileme ödenmediği için %s aboneliğinin süresi doldu. Mağazadan istediğin zaman yeniden abone olabilirsin."
+
+#: includes/class-blokbay-subs-renewals.php:485
+msgid "You can see and cancel your subscriptions in your account:"
+msgstr "Aboneliklerini hesabından görebilir ve iptal edebilirsin:"
+
+#: includes/class-blokbay-subs-store.php:55
+msgid "No crypto subscriptions yet."
+msgstr "Henüz kripto abonelik yok."
+
+#: includes/class-blokbay-subs-store.php:214
+msgid "Pending"
+msgstr "Beklemede"
+
+#: includes/class-blokbay-subs-store.php:215
+msgid "Active"
+msgstr "Aktif"
+
+#: includes/class-blokbay-subs-store.php:216
+msgid "Suspended"
+msgstr "Askıya alındı"
+
+#: includes/class-blokbay-subs-store.php:217
+msgid "Pending cancellation"
+msgstr "İptal bekliyor"
+
+#: includes/class-blokbay-subs-store.php:218
+msgid "Cancelled"
+msgstr "İptal edildi"
+
+#: includes/class-blokbay-subs-store.php:219
+msgid "Expired"
+msgstr "Süresi doldu"
+
+#: includes/class-blokbay-subs-store.php:220
+msgid "Ended"
+msgstr "Sona erdi"
+
+#: includes/class-blokbay-subs-store.php:243
+msgid "every week"
+msgstr "her hafta"
+
+#: includes/class-blokbay-subs-store.php:244
+msgid "every month"
+msgstr "her ay"
+
+#: includes/class-blokbay-subs-store.php:245
+msgid "every year"
+msgstr "her yıl"
+
+#. translators: 1: amount, 2: billing period ("every month").
+#: includes/class-blokbay-subs-store.php:259
+#, php-format
+msgid "%1$s %2$s"
+msgstr "%1$s %2$s"
+
+#: includes/class-blokbay-subs-wcs.php:85
+msgid "Blokbay: payment link sent to the customer."
+msgstr "Blokbay: ödeme bağlantısı müşteriye gönderildi."
+
+#. Plugin Name of the plugin
+#: blokbay-crypto-subscriptions.php
+msgid "Blokbay Crypto Subscriptions for WooCommerce – USDT, USDC Recurring Payments"
+msgstr "Blokbay WooCommerce için Kripto Abonelikler – USDT, USDC Tekrarlayan Ödemeler"
+
+#. Description of the plugin
+#: blokbay-crypto-subscriptions.php
+msgid "Crypto subscriptions and recurring crypto payments for WooCommerce: weekly, monthly or yearly plans paid in USDT, USDC, ETH, BTC or SOL. Every renewal is a payment link sent by email, paid straight to your wallet. Works alone or with WooCommerce Subscriptions. 1% per payment."
+msgstr "WooCommerce için kripto abonelikler ve tekrarlayan kripto ödemeleri: USDT, USDC, ETH, BTC veya SOL ile ödenen haftalık, aylık ya da yıllık planlar. Her yenileme, e-postayla gönderilen ve doğrudan cüzdanına ödenen bir ödeme bağlantısıdır. Tek başına veya WooCommerce Subscriptions ile çalışır. Ödeme başına 1%."
