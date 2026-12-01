@@ -1,5 +1,8 @@
 # Blokbay Crypto Subscriptions for WooCommerce: recurring payments in USDT, USDC, Bitcoin
 
+
+**Full guide, FAQ and setup in 16 languages: [Crypto subscriptions for WooCommerce](https://blokbay.com/crypto-payment-gateway/crypto-subscriptions)**
+
 Recurring crypto payments for WooCommerce: weekly, monthly or yearly plans paid in USDT, USDC, ETH, BTC or SOL, straight to your own wallet. 1% per payment, no monthly fee. License GPL-2.0-or-later.
 
 ## How renewals work
