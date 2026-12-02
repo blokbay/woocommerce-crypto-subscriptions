@@ -1,7 +1,7 @@
 msgid ""
 msgstr ""
 "Language: ko_KR\n"
-"Project-Id-Version: Blokbay Crypto Subscriptions 1.0.1\n"
+"Project-Id-Version: Blokbay Crypto Subscriptions 1.1.0\n"
 "Report-Msgid-Bugs-To: https://wordpress.org/support/plugin/blokbay-crypto-subscriptions\n"
 "MIME-Version: 1.0\n"
 "Content-Type: text/plain; charset=UTF-8\n"
@@ -13,7 +13,7 @@ msgstr ""
 "X-Domain: blokbay-crypto-subscriptions\n"
 "Plural-Forms: nplurals=1; plural=0;\n"
 
-#: blokbay-crypto-subscriptions.php:180
+#: blokbay-crypto-subscriptions.php:196
 msgid "Settings"
 msgstr "설정"
 
@@ -29,7 +29,7 @@ msgstr "아직 암호화폐 구독이 없습니다."
 msgid "Subscription"
 msgstr "구독"
 
-#: includes/class-blokbay-subs-account.php:78 includes/class-blokbay-subs-account.php:92 includes/class-blokbay-subs-admin.php:38
+#: includes/class-blokbay-subs-account.php:78 includes/class-blokbay-subs-account.php:92 includes/class-blokbay-subs-admin.php:38 includes/class-blokbay-subs-connect.php:513
 msgid "Status"
 msgstr "상태"
 
@@ -102,6 +102,197 @@ msgstr "고객에게 결제 링크를 보냈습니다."
 #: includes/class-blokbay-subs-blocks.php:66 includes/class-blokbay-subs-gateway.php:34 includes/class-blokbay-subs-gateway.php:55
 msgid "Pay with crypto"
 msgstr "암호화폐로 결제"
+
+#: includes/class-blokbay-subs-connect.php:176
+msgid "Sorry, you are not allowed to do that."
+msgstr "죄송합니다. 이 작업을 수행할 권한이 없습니다."
+
+#: includes/class-blokbay-subs-connect.php:430
+msgid "OK:"
+msgstr "정상:"
+
+#: includes/class-blokbay-subs-connect.php:430
+msgid "To do:"
+msgstr "할 일:"
+
+#: includes/class-blokbay-subs-connect.php:454
+msgid "Blokbay does not accept the saved secret key (it was replaced or mistyped): payments cannot be created."
+msgstr "Blokbay가 저장된 비밀 키를 받아들이지 않습니다(교체되었거나 잘못 입력됨). 결제를 만들 수 없습니다."
+
+#. translators: %s: host name of another site.
+#: includes/class-blokbay-subs-connect.php:454 includes/class-blokbay-subs-connect.php:482 includes/class-blokbay-subs-connect.php:485 includes/class-blokbay-subs-connect.php:569
+msgid "Connect again"
+msgstr "다시 연결"
+
+#: includes/class-blokbay-subs-connect.php:456
+msgid "Blokbay could not be reached right now, so the status cannot be shown. Reload this page in a minute."
+msgstr "지금은 Blokbay에 연결할 수 없어 상태를 표시할 수 없습니다. 1분 뒤에 이 페이지를 새로 고치세요."
+
+#: includes/class-blokbay-subs-connect.php:460
+msgid "Connected: the API keys are valid."
+msgstr "연결됨: API 키가 유효합니다."
+
+#. translators: %s: list of coins, for example "USDT, USDC, ETH".
+#: includes/class-blokbay-subs-connect.php:471
+#, php-format
+msgid "Wallet set: your customers can pay with %s."
+msgstr "지갑 설정됨: 고객이 %s(으)로 결제할 수 있습니다."
+
+#: includes/class-blokbay-subs-connect.php:473
+msgid "No wallet address yet: customers cannot pay until you add the address where you want to be paid."
+msgstr "아직 지갑 주소가 없습니다. 결제받을 주소를 추가하기 전에는 고객이 결제할 수 없습니다."
+
+#: includes/class-blokbay-subs-connect.php:473
+msgid "Add your wallet"
+msgstr "지갑 추가"
+
+#: includes/class-blokbay-subs-connect.php:482
+msgid "Payment notifications are not set up: Blokbay does not know the address of this site, so payments are confirmed only when the customer comes back."
+msgstr "결제 알림이 설정되지 않았습니다. Blokbay가 이 사이트의 주소를 모르기 때문에 고객이 돌아올 때만 결제가 확인됩니다."
+
+#. translators: %s: host name of another site.
+#: includes/class-blokbay-subs-connect.php:485
+#, php-format
+msgid "Payment notifications go to another site (%s), not to this site."
+msgstr "결제 알림이 이 사이트가 아닌 다른 사이트(%s)로 전송되고 있습니다."
+
+#. translators: %s: date and time.
+#: includes/class-blokbay-subs-connect.php:488
+#, php-format
+msgid "Payment notifications work: last event received on %s."
+msgstr "결제 알림이 정상 작동합니다. 마지막 이벤트 수신: %s."
+
+#: includes/class-blokbay-subs-connect.php:490
+msgid "No payment notification has reached this site yet. Send a test event from your Blokbay dashboard and reload this page."
+msgstr "아직 이 사이트에 도착한 결제 알림이 없습니다. Blokbay 대시보드에서 테스트 이벤트를 보내고 이 페이지를 새로 고치세요."
+
+#: includes/class-blokbay-subs-connect.php:490
+msgid "Send a test event"
+msgstr "테스트 이벤트 보내기"
+
+#. translators: 1: amount, 2: currency, 3: date and time.
+#: includes/class-blokbay-subs-connect.php:498
+#, php-format
+msgid "Last payment received: %1$s %2$s on %3$s."
+msgstr "마지막으로 받은 결제: %1$s %2$s, %3$s."
+
+#: includes/class-blokbay-subs-connect.php:500
+msgid "No payment received yet. Make a real test payment of 1 USD and watch it arrive in your wallet."
+msgstr "아직 받은 결제가 없습니다. 1 USD 실제 테스트 결제를 하고 지갑에 도착하는 것을 확인하세요."
+
+#: includes/class-blokbay-subs-connect.php:515
+msgid "Make a 1 USD test payment"
+msgstr "1 USD 테스트 결제하기"
+
+#: includes/class-blokbay-subs-connect.php:528
+msgid "Your site is connected to Blokbay: the keys and the payment notifications are set up."
+msgstr "사이트가 Blokbay에 연결되었습니다. 키와 결제 알림이 설정되었습니다."
+
+#: includes/class-blokbay-subs-connect.php:529
+msgid "Crypto payments are active and go straight to your wallet. We created your Blokbay account: check your inbox to open your dashboard."
+msgstr "암호화폐 결제가 활성화되어 지갑으로 바로 들어옵니다. Blokbay 계정을 만들었습니다. 받은편지함을 확인해 대시보드를 여세요."
+
+#: includes/class-blokbay-subs-connect.php:530
+msgid "The connection was cancelled. Nothing was changed."
+msgstr "연결이 취소되었습니다. 변경된 것은 없습니다."
+
+#: includes/class-blokbay-subs-connect.php:531
+msgid "The connection could not be verified (it expired or was started in another browser). Click the button again."
+msgstr "연결을 확인할 수 없습니다(만료되었거나 다른 브라우저에서 시작됨). 버튼을 다시 누르세요."
+
+#: includes/class-blokbay-subs-connect.php:532
+msgid "Blokbay could not complete the connection. Try again in a minute, or paste your API keys in the advanced settings."
+msgstr "Blokbay가 연결을 완료하지 못했습니다. 1분 뒤에 다시 시도하거나 고급 설정에 API 키를 붙여 넣으세요."
+
+#: includes/class-blokbay-subs-connect.php:533
+msgid "This email already has a Blokbay account. Use \"Connect with Blokbay\" to connect this site to it."
+msgstr "이 이메일에는 이미 Blokbay 계정이 있습니다. \"Connect with Blokbay\"로 이 사이트를 그 계정에 연결하세요."
+
+#: includes/class-blokbay-subs-connect.php:534
+msgid "Too many activations from here right now. Use \"Connect with Blokbay\" instead, or try again later."
+msgstr "지금 이곳에서의 활성화가 너무 많습니다. 대신 \"Connect with Blokbay\"를 사용하거나 나중에 다시 시도하세요."
+
+#: includes/class-blokbay-subs-connect.php:535
+msgid "The wallet address is not valid: paste an EVM address (0x followed by 40 characters)."
+msgstr "지갑 주소가 올바르지 않습니다. EVM 주소(0x 뒤 40자)를 붙여 넣으세요."
+
+#: includes/class-blokbay-subs-connect.php:536
+msgid "Enter a valid email address."
+msgstr "올바른 이메일 주소를 입력하세요."
+
+#: includes/class-blokbay-subs-connect.php:537
+msgid "One-click activation needs a public https address for this site. Paste your API keys in the advanced settings instead."
+msgstr "원클릭 활성화에는 이 사이트의 공개 https 주소가 필요합니다. 대신 고급 설정에 API 키를 붙여 넣으세요."
+
+#: includes/class-blokbay-subs-connect.php:559
+msgid "Connect with Blokbay"
+msgstr "Connect with Blokbay"
+
+#: includes/class-blokbay-subs-connect.php:563
+msgid "Connected to Blokbay"
+msgstr "Blokbay에 연결됨"
+
+#. translators: %s: email address of the Blokbay account.
+#: includes/class-blokbay-subs-connect.php:566
+#, php-format
+msgid "Blokbay account: %s"
+msgstr "Blokbay 계정: %s"
+
+#: includes/class-blokbay-subs-connect.php:568
+msgid "Open the Blokbay dashboard"
+msgstr "Blokbay 대시보드 열기"
+
+#: includes/class-blokbay-subs-connect.php:572
+msgid "Connect with Blokbay in one click"
+msgstr "클릭 한 번으로 Blokbay에 연결"
+
+#: includes/class-blokbay-subs-connect.php:573
+msgid "Sign in to Blokbay (or create your account), confirm the wallet where you want to be paid and come back here: the keys and the payment notifications are set up for you. Nothing to copy."
+msgstr "Blokbay에 로그인(또는 계정 생성)하고 결제받을 지갑을 확인한 뒤 이곳으로 돌아오세요. 키와 결제 알림이 자동으로 설정됩니다. 복사할 것이 없습니다."
+
+#: includes/class-blokbay-subs-connect.php:577
+msgid "Or start with just a wallet"
+msgstr "또는 지갑만으로 시작하기"
+
+#: includes/class-blokbay-subs-connect.php:578
+msgid "Enter the wallet address where you want to be paid and your email. Payments work right away and go straight to that wallet; we create your Blokbay account and email you the link to your dashboard."
+msgstr "결제받을 지갑 주소와 이메일을 입력하세요. 결제는 바로 작동하며 그 지갑으로 직접 들어옵니다. Blokbay 계정을 만들어 대시보드 링크를 이메일로 보내드립니다."
+
+#: includes/class-blokbay-subs-connect.php:579
+msgid "Wallet address (EVM: Ethereum, Polygon, BNB Chain, Base, Arbitrum)"
+msgstr "지갑 주소 (EVM: Ethereum, Polygon, BNB Chain, Base, Arbitrum)"
+
+#: includes/class-blokbay-subs-connect.php:581
+msgid "Email"
+msgstr "이메일"
+
+#: includes/class-blokbay-subs-connect.php:583
+msgid "Activate"
+msgstr "활성화"
+
+#: includes/class-blokbay-subs-connect.php:584
+msgid "Only the public address: Blokbay never asks for private keys or recovery phrases. Already have a Blokbay account? Use \"Connect with Blokbay\"."
+msgstr "공개 주소만 입력하세요. Blokbay는 개인 키나 복구 문구를 절대 요청하지 않습니다. 이미 Blokbay 계정이 있나요? \"Connect with Blokbay\"를 사용하세요."
+
+#: includes/class-blokbay-subs-connect.php:585
+msgid "No wallet yet? Create one in 2 minutes."
+msgstr "아직 지갑이 없나요? 2분이면 만들 수 있습니다."
+
+#: includes/class-blokbay-subs-connect.php:585
+msgid "Do not use the deposit address of an exchange: use a wallet whose keys you hold."
+msgstr "거래소 입금 주소는 사용하지 말고, 키를 직접 보관하는 지갑을 사용하세요."
+
+#: includes/class-blokbay-subs-connect.php:585
+msgid "Which wallet to choose"
+msgstr "어떤 지갑을 고를까"
+
+#: includes/class-blokbay-subs-connect.php:662
+msgid "Advanced settings: API keys (for developers)"
+msgstr "고급 설정: API 키 (개발자용)"
+
+#: includes/class-blokbay-subs-connect.php:671
+msgid "These fields are filled in automatically when you connect. Paste keys by hand only if you manage them yourself."
+msgstr "연결하면 이 필드는 자동으로 채워집니다. 키를 직접 관리하는 경우에만 수동으로 붙여 넣으세요."
 
 #: includes/class-blokbay-subs-gateway.php:24
 msgid "Crypto subscriptions (Blokbay)"
@@ -219,47 +410,47 @@ msgstr "일시 중지 후 일수: 갱신이 여전히 미결제이면 구독이 
 msgid "Blokbay accepts prices in %2$s. This store works in %1$s, so the crypto payment method stays hidden at checkout."
 msgstr "Blokbay는 %2$s 가격을 지원합니다. 이 스토어는 %1$s을(를) 사용하므로 결제 화면에 암호화폐 결제 수단이 표시되지 않습니다."
 
-#: includes/class-blokbay-subs-gateway.php:281
+#: includes/class-blokbay-subs-gateway.php:283
 msgid "Connect your Blokbay account: until a secret key is saved, the method stays hidden at checkout."
 msgstr "Blokbay 계정을 연결하세요. 비밀 키가 저장되기 전까지는 결제 화면에 이 결제 수단이 표시되지 않습니다."
 
-#: includes/class-blokbay-subs-gateway.php:281
+#: includes/class-blokbay-subs-gateway.php:283
 msgid "Create a free account, add your wallet addresses in \"Payments on your site\", then paste the secret key, the public key and the webhook signing secret below. No documents are needed."
 msgstr "무료 계정을 만들고 '내 사이트에서 결제 받기'에서 지갑 주소를 추가한 다음, 아래에 비밀 키, 공개 키, webhook 서명 비밀 키를 붙여 넣으세요. 서류는 필요하지 않습니다."
 
-#: includes/class-blokbay-subs-gateway.php:281
+#: includes/class-blokbay-subs-gateway.php:283
 msgid "Connect your Blokbay account"
 msgstr "Blokbay 계정 연결"
 
-#: includes/class-blokbay-subs-gateway.php:283
+#: includes/class-blokbay-subs-gateway.php:285
 msgid "Using the keys of the Blokbay Crypto Payment Gateway plugin."
 msgstr "Blokbay Crypto Payment Gateway 플러그인의 키를 사용 중입니다."
 
-#: includes/class-blokbay-subs-gateway.php:312
+#: includes/class-blokbay-subs-gateway.php:314
 msgid "The crypto payment could not be created. Please try again or choose another method."
 msgstr "암호화폐 결제를 생성할 수 없습니다. 다시 시도하거나 다른 결제 수단을 선택하세요."
 
-#: includes/class-blokbay-subs-gateway.php:315
+#: includes/class-blokbay-subs-gateway.php:317
 msgid "Waiting for the crypto payment (Blokbay)."
 msgstr "암호화폐 결제 대기 중 (Blokbay)."
 
 #. translators: %s: order number.
-#: includes/class-blokbay-subs-gateway.php:340
+#: includes/class-blokbay-subs-gateway.php:342
 #, php-format
 msgid "Order %s"
 msgstr "주문 %s"
 
-#: includes/class-blokbay-subs-gateway.php:437
+#: includes/class-blokbay-subs-gateway.php:440
 msgid "Blokbay: amount does not match the order, check it in the Blokbay dashboard."
 msgstr "Blokbay: 금액이 주문과 일치하지 않습니다. Blokbay 대시보드에서 확인하세요."
 
 #. translators: 1: coin (USDT, USDC, ETH, BTC, SOL), 2: network, 3: transaction hash.
-#: includes/class-blokbay-subs-gateway.php:445
+#: includes/class-blokbay-subs-gateway.php:448
 #, php-format
 msgid "Blokbay: paid in %1$s on %2$s. Transaction %3$s"
 msgstr "Blokbay: %2$s에 %1$s(으)로 결제됨. 거래 %3$s"
 
-#: includes/class-blokbay-subs-gateway.php:451
+#: includes/class-blokbay-subs-gateway.php:454
 msgid "Blokbay: the crypto payment was not made in time."
 msgstr "Blokbay: 암호화폐 결제가 기한 내에 이루어지지 않았습니다."
 

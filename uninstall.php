@@ -20,11 +20,19 @@ if ( is_multisite() ) {
 		switch_to_blog( (int) $blokbay_subs_site_id );
 		delete_option( 'woocommerce_blokbay_subs_settings' );
 		delete_option( 'blokbay_subs_flush' );
+		delete_option( 'blokbay_subs_connected' );
+		delete_option( 'blokbay_subs_webhook_ok' );
+		delete_option( 'blokbay_subs_coins' );
+		delete_transient( 'blokbay_subs_connect_status' );
 		wp_clear_scheduled_hook( 'blokbay_subs_cron' );
 		restore_current_blog();
 	}
 } else {
 	delete_option( 'woocommerce_blokbay_subs_settings' );
 	delete_option( 'blokbay_subs_flush' );
+	delete_option( 'blokbay_subs_connected' );
+	delete_option( 'blokbay_subs_webhook_ok' );
+	delete_option( 'blokbay_subs_coins' );
+	delete_transient( 'blokbay_subs_connect_status' );
 	wp_clear_scheduled_hook( 'blokbay_subs_cron' );
 }

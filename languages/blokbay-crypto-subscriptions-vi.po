@@ -1,7 +1,7 @@
 msgid ""
 msgstr ""
 "Language: vi\n"
-"Project-Id-Version: Blokbay Crypto Subscriptions 1.0.1\n"
+"Project-Id-Version: Blokbay Crypto Subscriptions 1.1.0\n"
 "Report-Msgid-Bugs-To: https://wordpress.org/support/plugin/blokbay-crypto-subscriptions\n"
 "MIME-Version: 1.0\n"
 "Content-Type: text/plain; charset=UTF-8\n"
@@ -13,7 +13,7 @@ msgstr ""
 "X-Domain: blokbay-crypto-subscriptions\n"
 "Plural-Forms: nplurals=1; plural=0;\n"
 
-#: blokbay-crypto-subscriptions.php:180
+#: blokbay-crypto-subscriptions.php:196
 msgid "Settings"
 msgstr "Cài đặt"
 
@@ -29,7 +29,7 @@ msgstr "Bạn chưa có gói đăng ký crypto nào."
 msgid "Subscription"
 msgstr "Gói đăng ký"
 
-#: includes/class-blokbay-subs-account.php:78 includes/class-blokbay-subs-account.php:92 includes/class-blokbay-subs-admin.php:38
+#: includes/class-blokbay-subs-account.php:78 includes/class-blokbay-subs-account.php:92 includes/class-blokbay-subs-admin.php:38 includes/class-blokbay-subs-connect.php:513
 msgid "Status"
 msgstr "Trạng thái"
 
@@ -102,6 +102,197 @@ msgstr "Đã gửi liên kết thanh toán cho khách hàng."
 #: includes/class-blokbay-subs-blocks.php:66 includes/class-blokbay-subs-gateway.php:34 includes/class-blokbay-subs-gateway.php:55
 msgid "Pay with crypto"
 msgstr "Thanh toán bằng crypto"
+
+#: includes/class-blokbay-subs-connect.php:176
+msgid "Sorry, you are not allowed to do that."
+msgstr "Rất tiếc, bạn không được phép làm việc này."
+
+#: includes/class-blokbay-subs-connect.php:430
+msgid "OK:"
+msgstr "Ổn:"
+
+#: includes/class-blokbay-subs-connect.php:430
+msgid "To do:"
+msgstr "Cần làm:"
+
+#: includes/class-blokbay-subs-connect.php:454
+msgid "Blokbay does not accept the saved secret key (it was replaced or mistyped): payments cannot be created."
+msgstr "Blokbay không chấp nhận khóa bí mật đã lưu (khóa đã bị thay hoặc nhập sai): không thể tạo thanh toán."
+
+#. translators: %s: host name of another site.
+#: includes/class-blokbay-subs-connect.php:454 includes/class-blokbay-subs-connect.php:482 includes/class-blokbay-subs-connect.php:485 includes/class-blokbay-subs-connect.php:569
+msgid "Connect again"
+msgstr "Kết nối lại"
+
+#: includes/class-blokbay-subs-connect.php:456
+msgid "Blokbay could not be reached right now, so the status cannot be shown. Reload this page in a minute."
+msgstr "Hiện không thể liên lạc với Blokbay nên không hiển thị được trạng thái. Hãy tải lại trang này sau một phút."
+
+#: includes/class-blokbay-subs-connect.php:460
+msgid "Connected: the API keys are valid."
+msgstr "Đã kết nối: các khóa API hợp lệ."
+
+#. translators: %s: list of coins, for example "USDT, USDC, ETH".
+#: includes/class-blokbay-subs-connect.php:471
+#, php-format
+msgid "Wallet set: your customers can pay with %s."
+msgstr "Đã thiết lập ví: khách hàng của bạn có thể thanh toán bằng %s."
+
+#: includes/class-blokbay-subs-connect.php:473
+msgid "No wallet address yet: customers cannot pay until you add the address where you want to be paid."
+msgstr "Chưa có địa chỉ ví: khách hàng không thể thanh toán cho đến khi bạn thêm địa chỉ nhận tiền."
+
+#: includes/class-blokbay-subs-connect.php:473
+msgid "Add your wallet"
+msgstr "Thêm ví của bạn"
+
+#: includes/class-blokbay-subs-connect.php:482
+msgid "Payment notifications are not set up: Blokbay does not know the address of this site, so payments are confirmed only when the customer comes back."
+msgstr "Thông báo thanh toán chưa được thiết lập: Blokbay không biết địa chỉ của trang web này, nên thanh toán chỉ được xác nhận khi khách hàng quay lại."
+
+#. translators: %s: host name of another site.
+#: includes/class-blokbay-subs-connect.php:485
+#, php-format
+msgid "Payment notifications go to another site (%s), not to this site."
+msgstr "Thông báo thanh toán được gửi tới một trang web khác (%s), không phải trang này."
+
+#. translators: %s: date and time.
+#: includes/class-blokbay-subs-connect.php:488
+#, php-format
+msgid "Payment notifications work: last event received on %s."
+msgstr "Thông báo thanh toán hoạt động: sự kiện gần nhất nhận lúc %s."
+
+#: includes/class-blokbay-subs-connect.php:490
+msgid "No payment notification has reached this site yet. Send a test event from your Blokbay dashboard and reload this page."
+msgstr "Chưa có thông báo thanh toán nào tới trang web này. Hãy gửi một sự kiện thử từ bảng điều khiển Blokbay rồi tải lại trang này."
+
+#: includes/class-blokbay-subs-connect.php:490
+msgid "Send a test event"
+msgstr "Gửi sự kiện thử"
+
+#. translators: 1: amount, 2: currency, 3: date and time.
+#: includes/class-blokbay-subs-connect.php:498
+#, php-format
+msgid "Last payment received: %1$s %2$s on %3$s."
+msgstr "Khoản thanh toán gần nhất đã nhận: %1$s %2$s vào %3$s."
+
+#: includes/class-blokbay-subs-connect.php:500
+msgid "No payment received yet. Make a real test payment of 1 USD and watch it arrive in your wallet."
+msgstr "Chưa nhận được khoản thanh toán nào. Hãy thực hiện một khoản thanh toán thử thật 1 USD và xem nó về ví của bạn."
+
+#: includes/class-blokbay-subs-connect.php:515
+msgid "Make a 1 USD test payment"
+msgstr "Thực hiện thanh toán thử 1 USD"
+
+#: includes/class-blokbay-subs-connect.php:528
+msgid "Your site is connected to Blokbay: the keys and the payment notifications are set up."
+msgstr "Trang web của bạn đã kết nối với Blokbay: khóa và thông báo thanh toán đã được thiết lập."
+
+#: includes/class-blokbay-subs-connect.php:529
+msgid "Crypto payments are active and go straight to your wallet. We created your Blokbay account: check your inbox to open your dashboard."
+msgstr "Thanh toán crypto đã bật và đi thẳng vào ví của bạn. Chúng tôi đã tạo tài khoản Blokbay cho bạn: hãy kiểm tra hộp thư để mở bảng điều khiển."
+
+#: includes/class-blokbay-subs-connect.php:530
+msgid "The connection was cancelled. Nothing was changed."
+msgstr "Kết nối đã bị hủy. Không có gì thay đổi."
+
+#: includes/class-blokbay-subs-connect.php:531
+msgid "The connection could not be verified (it expired or was started in another browser). Click the button again."
+msgstr "Không thể xác minh kết nối (đã hết hạn hoặc được bắt đầu ở trình duyệt khác). Hãy nhấn nút lần nữa."
+
+#: includes/class-blokbay-subs-connect.php:532
+msgid "Blokbay could not complete the connection. Try again in a minute, or paste your API keys in the advanced settings."
+msgstr "Blokbay không thể hoàn tất kết nối. Hãy thử lại sau một phút, hoặc dán các khóa API vào phần cài đặt nâng cao."
+
+#: includes/class-blokbay-subs-connect.php:533
+msgid "This email already has a Blokbay account. Use \"Connect with Blokbay\" to connect this site to it."
+msgstr "Email này đã có tài khoản Blokbay. Hãy dùng \"Connect with Blokbay\" để kết nối trang web này với tài khoản đó."
+
+#: includes/class-blokbay-subs-connect.php:534
+msgid "Too many activations from here right now. Use \"Connect with Blokbay\" instead, or try again later."
+msgstr "Hiện có quá nhiều lượt kích hoạt từ đây. Hãy dùng \"Connect with Blokbay\", hoặc thử lại sau."
+
+#: includes/class-blokbay-subs-connect.php:535
+msgid "The wallet address is not valid: paste an EVM address (0x followed by 40 characters)."
+msgstr "Địa chỉ ví không hợp lệ: hãy dán một địa chỉ EVM (0x theo sau là 40 ký tự)."
+
+#: includes/class-blokbay-subs-connect.php:536
+msgid "Enter a valid email address."
+msgstr "Nhập một địa chỉ email hợp lệ."
+
+#: includes/class-blokbay-subs-connect.php:537
+msgid "One-click activation needs a public https address for this site. Paste your API keys in the advanced settings instead."
+msgstr "Kích hoạt một lần nhấp cần địa chỉ https công khai cho trang web này. Thay vào đó hãy dán các khóa API vào phần cài đặt nâng cao."
+
+#: includes/class-blokbay-subs-connect.php:559
+msgid "Connect with Blokbay"
+msgstr "Connect with Blokbay"
+
+#: includes/class-blokbay-subs-connect.php:563
+msgid "Connected to Blokbay"
+msgstr "Đã kết nối với Blokbay"
+
+#. translators: %s: email address of the Blokbay account.
+#: includes/class-blokbay-subs-connect.php:566
+#, php-format
+msgid "Blokbay account: %s"
+msgstr "Tài khoản Blokbay: %s"
+
+#: includes/class-blokbay-subs-connect.php:568
+msgid "Open the Blokbay dashboard"
+msgstr "Mở bảng điều khiển Blokbay"
+
+#: includes/class-blokbay-subs-connect.php:572
+msgid "Connect with Blokbay in one click"
+msgstr "Kết nối với Blokbay chỉ bằng một cú nhấp"
+
+#: includes/class-blokbay-subs-connect.php:573
+msgid "Sign in to Blokbay (or create your account), confirm the wallet where you want to be paid and come back here: the keys and the payment notifications are set up for you. Nothing to copy."
+msgstr "Đăng nhập Blokbay (hoặc tạo tài khoản), xác nhận ví bạn muốn nhận tiền rồi quay lại đây: khóa và thông báo thanh toán được thiết lập sẵn cho bạn. Không cần sao chép gì."
+
+#: includes/class-blokbay-subs-connect.php:577
+msgid "Or start with just a wallet"
+msgstr "Hoặc bắt đầu chỉ với một ví"
+
+#: includes/class-blokbay-subs-connect.php:578
+msgid "Enter the wallet address where you want to be paid and your email. Payments work right away and go straight to that wallet; we create your Blokbay account and email you the link to your dashboard."
+msgstr "Nhập địa chỉ ví bạn muốn nhận tiền và email của bạn. Thanh toán hoạt động ngay và đi thẳng vào ví đó; chúng tôi tạo tài khoản Blokbay và gửi email cho bạn liên kết tới bảng điều khiển."
+
+#: includes/class-blokbay-subs-connect.php:579
+msgid "Wallet address (EVM: Ethereum, Polygon, BNB Chain, Base, Arbitrum)"
+msgstr "Địa chỉ ví (EVM: Ethereum, Polygon, BNB Chain, Base, Arbitrum)"
+
+#: includes/class-blokbay-subs-connect.php:581
+msgid "Email"
+msgstr "Email"
+
+#: includes/class-blokbay-subs-connect.php:583
+msgid "Activate"
+msgstr "Kích hoạt"
+
+#: includes/class-blokbay-subs-connect.php:584
+msgid "Only the public address: Blokbay never asks for private keys or recovery phrases. Already have a Blokbay account? Use \"Connect with Blokbay\"."
+msgstr "Chỉ địa chỉ công khai: Blokbay không bao giờ hỏi khóa riêng tư hay cụm từ khôi phục. Đã có tài khoản Blokbay? Hãy dùng \"Connect with Blokbay\"."
+
+#: includes/class-blokbay-subs-connect.php:585
+msgid "No wallet yet? Create one in 2 minutes."
+msgstr "Chưa có ví? Tạo ví trong 2 phút."
+
+#: includes/class-blokbay-subs-connect.php:585
+msgid "Do not use the deposit address of an exchange: use a wallet whose keys you hold."
+msgstr "Đừng dùng địa chỉ nạp tiền của sàn giao dịch: hãy dùng ví mà bạn tự giữ khóa."
+
+#: includes/class-blokbay-subs-connect.php:585
+msgid "Which wallet to choose"
+msgstr "Nên chọn ví nào"
+
+#: includes/class-blokbay-subs-connect.php:662
+msgid "Advanced settings: API keys (for developers)"
+msgstr "Cài đặt nâng cao: khóa API (dành cho nhà phát triển)"
+
+#: includes/class-blokbay-subs-connect.php:671
+msgid "These fields are filled in automatically when you connect. Paste keys by hand only if you manage them yourself."
+msgstr "Các trường này được điền tự động khi bạn kết nối. Chỉ dán khóa bằng tay nếu bạn tự quản lý chúng."
 
 #: includes/class-blokbay-subs-gateway.php:24
 msgid "Crypto subscriptions (Blokbay)"
@@ -219,47 +410,47 @@ msgstr "Số ngày sau khi tạm ngưng: nếu vẫn chưa thanh toán gia hạn
 msgid "Blokbay accepts prices in %2$s. This store works in %1$s, so the crypto payment method stays hidden at checkout."
 msgstr "Blokbay chấp nhận giá bằng %2$s. Cửa hàng này dùng %1$s, vì vậy phương thức thanh toán crypto được ẩn khi thanh toán."
 
-#: includes/class-blokbay-subs-gateway.php:281
+#: includes/class-blokbay-subs-gateway.php:283
 msgid "Connect your Blokbay account: until a secret key is saved, the method stays hidden at checkout."
 msgstr "Kết nối tài khoản Blokbay của bạn: cho đến khi lưu khóa bí mật, phương thức này vẫn bị ẩn khi thanh toán."
 
-#: includes/class-blokbay-subs-gateway.php:281
+#: includes/class-blokbay-subs-gateway.php:283
 msgid "Create a free account, add your wallet addresses in \"Payments on your site\", then paste the secret key, the public key and the webhook signing secret below. No documents are needed."
 msgstr "Tạo tài khoản miễn phí, thêm địa chỉ ví của bạn trong \"Thanh toán trên website của bạn\", rồi dán khóa bí mật, khóa công khai và mã bí mật ký webhook vào bên dưới. Không cần giấy tờ."
 
-#: includes/class-blokbay-subs-gateway.php:281
+#: includes/class-blokbay-subs-gateway.php:283
 msgid "Connect your Blokbay account"
 msgstr "Kết nối tài khoản Blokbay của bạn"
 
-#: includes/class-blokbay-subs-gateway.php:283
+#: includes/class-blokbay-subs-gateway.php:285
 msgid "Using the keys of the Blokbay Crypto Payment Gateway plugin."
 msgstr "Đang dùng các khóa của plugin Blokbay Crypto Payment Gateway."
 
-#: includes/class-blokbay-subs-gateway.php:312
+#: includes/class-blokbay-subs-gateway.php:314
 msgid "The crypto payment could not be created. Please try again or choose another method."
 msgstr "Không thể tạo khoản thanh toán crypto. Vui lòng thử lại hoặc chọn phương thức khác."
 
-#: includes/class-blokbay-subs-gateway.php:315
+#: includes/class-blokbay-subs-gateway.php:317
 msgid "Waiting for the crypto payment (Blokbay)."
 msgstr "Đang chờ thanh toán crypto (Blokbay)."
 
 #. translators: %s: order number.
-#: includes/class-blokbay-subs-gateway.php:340
+#: includes/class-blokbay-subs-gateway.php:342
 #, php-format
 msgid "Order %s"
 msgstr "Đơn hàng %s"
 
-#: includes/class-blokbay-subs-gateway.php:437
+#: includes/class-blokbay-subs-gateway.php:440
 msgid "Blokbay: amount does not match the order, check it in the Blokbay dashboard."
 msgstr "Blokbay: số tiền không khớp với đơn hàng, hãy kiểm tra trong bảng điều khiển Blokbay."
 
 #. translators: 1: coin (USDT, USDC, ETH, BTC, SOL), 2: network, 3: transaction hash.
-#: includes/class-blokbay-subs-gateway.php:445
+#: includes/class-blokbay-subs-gateway.php:448
 #, php-format
 msgid "Blokbay: paid in %1$s on %2$s. Transaction %3$s"
 msgstr "Blokbay: đã thanh toán bằng %1$s vào %2$s. Giao dịch %3$s"
 
-#: includes/class-blokbay-subs-gateway.php:451
+#: includes/class-blokbay-subs-gateway.php:454
 msgid "Blokbay: the crypto payment was not made in time."
 msgstr "Blokbay: khoản thanh toán crypto không được thực hiện đúng hạn."
 

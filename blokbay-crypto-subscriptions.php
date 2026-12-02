@@ -3,7 +3,7 @@
  * Plugin Name:          Blokbay Crypto Subscriptions for WooCommerce – USDT, USDC Recurring Payments
  * Plugin URI:           https://blokbay.com/crypto-payment-gateway
  * Description:          Crypto subscriptions and recurring crypto payments for WooCommerce: weekly, monthly or yearly plans paid in USDT, USDC, ETH, BTC or SOL. Every renewal is a payment link sent by email, paid straight to your wallet. Works alone or with WooCommerce Subscriptions. 1% per payment.
- * Version:              1.0.1
+ * Version:              1.1.0
  * Requires at least:    6.6
  * Requires PHP:         7.4
  * Requires Plugins:     woocommerce
@@ -21,7 +21,7 @@
 
 defined( 'ABSPATH' ) || exit;
 
-define( 'BLOKBAY_SUBS_VERSION', '1.0.1' );
+define( 'BLOKBAY_SUBS_VERSION', '1.1.0' );
 define( 'BLOKBAY_SUBS_FILE', __FILE__ );
 
 /**
@@ -52,6 +52,7 @@ function blokbay_subs_init() {
 	}
 	$dir = __DIR__ . '/includes/';
 	require_once $dir . 'class-blokbay-subs-api.php';
+	require_once $dir . 'class-blokbay-subs-connect.php';
 	require_once $dir . 'class-blokbay-subs-schedule.php';
 	require_once $dir . 'class-blokbay-subs-store.php';
 	require_once $dir . 'class-blokbay-subs-product.php';
@@ -68,6 +69,21 @@ function blokbay_subs_init() {
 	Blokbay_Subs_WCS::init();
 	Blokbay_Subs_Renewals::init();
 	Blokbay_Subs_Account::init();
+	// One-click connection. When the Blokbay Crypto Payment Gateway plugin is active its webhook address is kept: it forwards the events.
+	Blokbay_Subs_Connect::init(
+		array(
+			'capability'   => 'manage_woocommerce',
+			'settings_url' => admin_url( 'admin.php?page=wc-settings&tab=checkout&section=blokbay_subs' ),
+			'webhook_url'  => class_exists( 'Blokbay_WC_Gateway' ) ? add_query_arg( 'wc-api', 'blokbay', home_url( '/' ) ) : Blokbay_Subs_Gateway::webhook_url(),
+			'logo'         => plugins_url( 'assets/images/crypto.svg', BLOKBAY_SUBS_FILE ),
+			'get'          => static function () {
+				return Blokbay_Subs_Gateway::instance()->keys();
+			},
+			'save'         => static function ( array $keys ) {
+				Blokbay_Subs_Connect::wc_save( 'woocommerce_blokbay_subs_settings', $keys );
+			},
+		)
+	);
 	if ( is_admin() ) {
 		require_once $dir . 'class-blokbay-subs-admin.php';
 		Blokbay_Subs_Admin::init();

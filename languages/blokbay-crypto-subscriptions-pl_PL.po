@@ -1,7 +1,7 @@
 msgid ""
 msgstr ""
 "Language: pl_PL\n"
-"Project-Id-Version: Blokbay Crypto Subscriptions 1.0.1\n"
+"Project-Id-Version: Blokbay Crypto Subscriptions 1.1.0\n"
 "Report-Msgid-Bugs-To: https://wordpress.org/support/plugin/blokbay-crypto-subscriptions\n"
 "MIME-Version: 1.0\n"
 "Content-Type: text/plain; charset=UTF-8\n"
@@ -13,7 +13,7 @@ msgstr ""
 "X-Domain: blokbay-crypto-subscriptions\n"
 "Plural-Forms: nplurals=3; plural=(n==1 ? 0 : n%10>=2 && n%10<=4 && (n%100<12 || n%100>14) ? 1 : 2);\n"
 
-#: blokbay-crypto-subscriptions.php:180
+#: blokbay-crypto-subscriptions.php:196
 msgid "Settings"
 msgstr "Ustawienia"
 
@@ -29,7 +29,7 @@ msgstr "Nie masz jeszcze żadnych subskrypcji krypto."
 msgid "Subscription"
 msgstr "Subskrypcja"
 
-#: includes/class-blokbay-subs-account.php:78 includes/class-blokbay-subs-account.php:92 includes/class-blokbay-subs-admin.php:38
+#: includes/class-blokbay-subs-account.php:78 includes/class-blokbay-subs-account.php:92 includes/class-blokbay-subs-admin.php:38 includes/class-blokbay-subs-connect.php:513
 msgid "Status"
 msgstr "Status"
 
@@ -102,6 +102,197 @@ msgstr "Link do płatności wysłany do klienta."
 #: includes/class-blokbay-subs-blocks.php:66 includes/class-blokbay-subs-gateway.php:34 includes/class-blokbay-subs-gateway.php:55
 msgid "Pay with crypto"
 msgstr "Zapłać kryptowalutą"
+
+#: includes/class-blokbay-subs-connect.php:176
+msgid "Sorry, you are not allowed to do that."
+msgstr "Niestety nie masz uprawnień, aby to zrobić."
+
+#: includes/class-blokbay-subs-connect.php:430
+msgid "OK:"
+msgstr "OK:"
+
+#: includes/class-blokbay-subs-connect.php:430
+msgid "To do:"
+msgstr "Do zrobienia:"
+
+#: includes/class-blokbay-subs-connect.php:454
+msgid "Blokbay does not accept the saved secret key (it was replaced or mistyped): payments cannot be created."
+msgstr "Blokbay nie akceptuje zapisanego tajnego klucza (został zastąpiony lub błędnie wpisany): nie można tworzyć płatności."
+
+#. translators: %s: host name of another site.
+#: includes/class-blokbay-subs-connect.php:454 includes/class-blokbay-subs-connect.php:482 includes/class-blokbay-subs-connect.php:485 includes/class-blokbay-subs-connect.php:569
+msgid "Connect again"
+msgstr "Połącz ponownie"
+
+#: includes/class-blokbay-subs-connect.php:456
+msgid "Blokbay could not be reached right now, so the status cannot be shown. Reload this page in a minute."
+msgstr "Nie można teraz połączyć się z Blokbay, więc nie da się pokazać statusu. Odśwież tę stronę za minutę."
+
+#: includes/class-blokbay-subs-connect.php:460
+msgid "Connected: the API keys are valid."
+msgstr "Połączono: klucze API są prawidłowe."
+
+#. translators: %s: list of coins, for example "USDT, USDC, ETH".
+#: includes/class-blokbay-subs-connect.php:471
+#, php-format
+msgid "Wallet set: your customers can pay with %s."
+msgstr "Portfel ustawiony: Twoi klienci mogą płacić w %s."
+
+#: includes/class-blokbay-subs-connect.php:473
+msgid "No wallet address yet: customers cannot pay until you add the address where you want to be paid."
+msgstr "Brak adresu portfela: klienci nie mogą płacić, dopóki nie dodasz adresu, na który chcesz otrzymywać płatności."
+
+#: includes/class-blokbay-subs-connect.php:473
+msgid "Add your wallet"
+msgstr "Dodaj swój portfel"
+
+#: includes/class-blokbay-subs-connect.php:482
+msgid "Payment notifications are not set up: Blokbay does not know the address of this site, so payments are confirmed only when the customer comes back."
+msgstr "Powiadomienia o płatnościach nie są ustawione: Blokbay nie zna adresu tej strony, więc płatności są potwierdzane dopiero, gdy klient wróci."
+
+#. translators: %s: host name of another site.
+#: includes/class-blokbay-subs-connect.php:485
+#, php-format
+msgid "Payment notifications go to another site (%s), not to this site."
+msgstr "Powiadomienia o płatnościach trafiają na inną stronę (%s), nie na tę."
+
+#. translators: %s: date and time.
+#: includes/class-blokbay-subs-connect.php:488
+#, php-format
+msgid "Payment notifications work: last event received on %s."
+msgstr "Powiadomienia o płatnościach działają: ostatnie zdarzenie odebrano %s."
+
+#: includes/class-blokbay-subs-connect.php:490
+msgid "No payment notification has reached this site yet. Send a test event from your Blokbay dashboard and reload this page."
+msgstr "Na tę stronę nie dotarło jeszcze żadne powiadomienie o płatności. Wyślij zdarzenie testowe z panelu Blokbay i odśwież tę stronę."
+
+#: includes/class-blokbay-subs-connect.php:490
+msgid "Send a test event"
+msgstr "Wyślij zdarzenie testowe"
+
+#. translators: 1: amount, 2: currency, 3: date and time.
+#: includes/class-blokbay-subs-connect.php:498
+#, php-format
+msgid "Last payment received: %1$s %2$s on %3$s."
+msgstr "Ostatnia otrzymana płatność: %1$s %2$s, %3$s."
+
+#: includes/class-blokbay-subs-connect.php:500
+msgid "No payment received yet. Make a real test payment of 1 USD and watch it arrive in your wallet."
+msgstr "Nie otrzymano jeszcze żadnej płatności. Zrób prawdziwą płatność testową na 1 USD i zobacz, jak trafia do Twojego portfela."
+
+#: includes/class-blokbay-subs-connect.php:515
+msgid "Make a 1 USD test payment"
+msgstr "Zrób płatność testową na 1 USD"
+
+#: includes/class-blokbay-subs-connect.php:528
+msgid "Your site is connected to Blokbay: the keys and the payment notifications are set up."
+msgstr "Twoja strona jest połączona z Blokbay: klucze i powiadomienia o płatnościach są ustawione."
+
+#: includes/class-blokbay-subs-connect.php:529
+msgid "Crypto payments are active and go straight to your wallet. We created your Blokbay account: check your inbox to open your dashboard."
+msgstr "Płatności krypto są aktywne i trafiają prosto do Twojego portfela. Utworzyliśmy Twoje konto Blokbay: sprawdź skrzynkę, aby otworzyć panel."
+
+#: includes/class-blokbay-subs-connect.php:530
+msgid "The connection was cancelled. Nothing was changed."
+msgstr "Połączenie zostało anulowane. Nic się nie zmieniło."
+
+#: includes/class-blokbay-subs-connect.php:531
+msgid "The connection could not be verified (it expired or was started in another browser). Click the button again."
+msgstr "Nie udało się zweryfikować połączenia (wygasło lub zostało rozpoczęte w innej przeglądarce). Kliknij przycisk ponownie."
+
+#: includes/class-blokbay-subs-connect.php:532
+msgid "Blokbay could not complete the connection. Try again in a minute, or paste your API keys in the advanced settings."
+msgstr "Blokbay nie mógł dokończyć połączenia. Spróbuj ponownie za minutę albo wklej klucze API w ustawieniach zaawansowanych."
+
+#: includes/class-blokbay-subs-connect.php:533
+msgid "This email already has a Blokbay account. Use \"Connect with Blokbay\" to connect this site to it."
+msgstr "Ten e-mail ma już konto Blokbay. Użyj „Connect with Blokbay”, aby połączyć z nim tę stronę."
+
+#: includes/class-blokbay-subs-connect.php:534
+msgid "Too many activations from here right now. Use \"Connect with Blokbay\" instead, or try again later."
+msgstr "Zbyt wiele aktywacji z tego miejsca w tej chwili. Użyj „Connect with Blokbay” albo spróbuj później."
+
+#: includes/class-blokbay-subs-connect.php:535
+msgid "The wallet address is not valid: paste an EVM address (0x followed by 40 characters)."
+msgstr "Adres portfela jest nieprawidłowy: wklej adres EVM (0x i 40 znaków)."
+
+#: includes/class-blokbay-subs-connect.php:536
+msgid "Enter a valid email address."
+msgstr "Wpisz prawidłowy adres e-mail."
+
+#: includes/class-blokbay-subs-connect.php:537
+msgid "One-click activation needs a public https address for this site. Paste your API keys in the advanced settings instead."
+msgstr "Aktywacja jednym kliknięciem wymaga publicznego adresu https tej strony. Zamiast tego wklej klucze API w ustawieniach zaawansowanych."
+
+#: includes/class-blokbay-subs-connect.php:559
+msgid "Connect with Blokbay"
+msgstr "Connect with Blokbay"
+
+#: includes/class-blokbay-subs-connect.php:563
+msgid "Connected to Blokbay"
+msgstr "Połączono z Blokbay"
+
+#. translators: %s: email address of the Blokbay account.
+#: includes/class-blokbay-subs-connect.php:566
+#, php-format
+msgid "Blokbay account: %s"
+msgstr "Konto Blokbay: %s"
+
+#: includes/class-blokbay-subs-connect.php:568
+msgid "Open the Blokbay dashboard"
+msgstr "Otwórz panel Blokbay"
+
+#: includes/class-blokbay-subs-connect.php:572
+msgid "Connect with Blokbay in one click"
+msgstr "Połącz z Blokbay jednym kliknięciem"
+
+#: includes/class-blokbay-subs-connect.php:573
+msgid "Sign in to Blokbay (or create your account), confirm the wallet where you want to be paid and come back here: the keys and the payment notifications are set up for you. Nothing to copy."
+msgstr "Zaloguj się do Blokbay (lub załóż konto), potwierdź portfel, na który chcesz otrzymywać płatności, i wróć tutaj: klucze i powiadomienia o płatnościach ustawią się same. Nic nie trzeba kopiować."
+
+#: includes/class-blokbay-subs-connect.php:577
+msgid "Or start with just a wallet"
+msgstr "Albo zacznij tylko z portfelem"
+
+#: includes/class-blokbay-subs-connect.php:578
+msgid "Enter the wallet address where you want to be paid and your email. Payments work right away and go straight to that wallet; we create your Blokbay account and email you the link to your dashboard."
+msgstr "Wpisz adres portfela, na który chcesz otrzymywać płatności, oraz swój e-mail. Płatności działają od razu i trafiają prosto do tego portfela; tworzymy Twoje konto Blokbay i wysyłamy e-mailem link do panelu."
+
+#: includes/class-blokbay-subs-connect.php:579
+msgid "Wallet address (EVM: Ethereum, Polygon, BNB Chain, Base, Arbitrum)"
+msgstr "Adres portfela (EVM: Ethereum, Polygon, BNB Chain, Base, Arbitrum)"
+
+#: includes/class-blokbay-subs-connect.php:581
+msgid "Email"
+msgstr "E-mail"
+
+#: includes/class-blokbay-subs-connect.php:583
+msgid "Activate"
+msgstr "Aktywuj"
+
+#: includes/class-blokbay-subs-connect.php:584
+msgid "Only the public address: Blokbay never asks for private keys or recovery phrases. Already have a Blokbay account? Use \"Connect with Blokbay\"."
+msgstr "Tylko adres publiczny: Blokbay nigdy nie prosi o klucze prywatne ani frazy odzyskiwania. Masz już konto Blokbay? Użyj „Connect with Blokbay”."
+
+#: includes/class-blokbay-subs-connect.php:585
+msgid "No wallet yet? Create one in 2 minutes."
+msgstr "Nie masz jeszcze portfela? Załóż go w 2 minuty."
+
+#: includes/class-blokbay-subs-connect.php:585
+msgid "Do not use the deposit address of an exchange: use a wallet whose keys you hold."
+msgstr "Nie używaj adresu depozytowego giełdy: użyj portfela, do którego klucze masz Ty."
+
+#: includes/class-blokbay-subs-connect.php:585
+msgid "Which wallet to choose"
+msgstr "Jaki portfel wybrać"
+
+#: includes/class-blokbay-subs-connect.php:662
+msgid "Advanced settings: API keys (for developers)"
+msgstr "Ustawienia zaawansowane: klucze API (dla programistów)"
+
+#: includes/class-blokbay-subs-connect.php:671
+msgid "These fields are filled in automatically when you connect. Paste keys by hand only if you manage them yourself."
+msgstr "Te pola wypełniają się automatycznie po połączeniu. Wklejaj klucze ręcznie tylko wtedy, gdy zarządzasz nimi samodzielnie."
 
 #: includes/class-blokbay-subs-gateway.php:24
 msgid "Crypto subscriptions (Blokbay)"
@@ -219,47 +410,47 @@ msgstr "Dni po zawieszeniu: jeśli odnowienie nadal nie jest opłacone, subskryp
 msgid "Blokbay accepts prices in %2$s. This store works in %1$s, so the crypto payment method stays hidden at checkout."
 msgstr "Blokbay akceptuje ceny w %2$s. Ten sklep działa w %1$s, więc metoda płatności krypto pozostaje ukryta przy składaniu zamówienia."
 
-#: includes/class-blokbay-subs-gateway.php:281
+#: includes/class-blokbay-subs-gateway.php:283
 msgid "Connect your Blokbay account: until a secret key is saved, the method stays hidden at checkout."
 msgstr "Połącz swoje konto Blokbay: dopóki nie zapiszesz klucza tajnego, metoda pozostaje ukryta przy składaniu zamówienia."
 
-#: includes/class-blokbay-subs-gateway.php:281
+#: includes/class-blokbay-subs-gateway.php:283
 msgid "Create a free account, add your wallet addresses in \"Payments on your site\", then paste the secret key, the public key and the webhook signing secret below. No documents are needed."
 msgstr "Załóż darmowe konto, dodaj adresy swoich portfeli w \"Płatności na twojej stronie\", a następnie wklej poniżej klucz tajny, klucz publiczny i sekret podpisu webhooka. Nie są potrzebne żadne dokumenty."
 
-#: includes/class-blokbay-subs-gateway.php:281
+#: includes/class-blokbay-subs-gateway.php:283
 msgid "Connect your Blokbay account"
 msgstr "Połącz swoje konto Blokbay"
 
-#: includes/class-blokbay-subs-gateway.php:283
+#: includes/class-blokbay-subs-gateway.php:285
 msgid "Using the keys of the Blokbay Crypto Payment Gateway plugin."
 msgstr "Używane są klucze wtyczki Blokbay Crypto Payment Gateway."
 
-#: includes/class-blokbay-subs-gateway.php:312
+#: includes/class-blokbay-subs-gateway.php:314
 msgid "The crypto payment could not be created. Please try again or choose another method."
 msgstr "Nie udało się utworzyć płatności krypto. Spróbuj ponownie lub wybierz inną metodę."
 
-#: includes/class-blokbay-subs-gateway.php:315
+#: includes/class-blokbay-subs-gateway.php:317
 msgid "Waiting for the crypto payment (Blokbay)."
 msgstr "Oczekiwanie na płatność krypto (Blokbay)."
 
 #. translators: %s: order number.
-#: includes/class-blokbay-subs-gateway.php:340
+#: includes/class-blokbay-subs-gateway.php:342
 #, php-format
 msgid "Order %s"
 msgstr "Zamówienie %s"
 
-#: includes/class-blokbay-subs-gateway.php:437
+#: includes/class-blokbay-subs-gateway.php:440
 msgid "Blokbay: amount does not match the order, check it in the Blokbay dashboard."
 msgstr "Blokbay: kwota nie zgadza się z zamówieniem, sprawdź ją w panelu Blokbay."
 
 #. translators: 1: coin (USDT, USDC, ETH, BTC, SOL), 2: network, 3: transaction hash.
-#: includes/class-blokbay-subs-gateway.php:445
+#: includes/class-blokbay-subs-gateway.php:448
 #, php-format
 msgid "Blokbay: paid in %1$s on %2$s. Transaction %3$s"
 msgstr "Blokbay: zapłacono w %1$s, data: %2$s. Transakcja %3$s"
 
-#: includes/class-blokbay-subs-gateway.php:451
+#: includes/class-blokbay-subs-gateway.php:454
 msgid "Blokbay: the crypto payment was not made in time."
 msgstr "Blokbay: płatność krypto nie została wykonana na czas."
 

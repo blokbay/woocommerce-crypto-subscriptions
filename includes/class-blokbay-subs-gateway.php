@@ -32,7 +32,7 @@ class Blokbay_Subs_Gateway extends WC_Payment_Gateway {
 		$this->init_form_fields();
 		$this->init_settings();
 		$this->title       = $this->get_option( 'title', __( 'Pay with crypto', 'blokbay-crypto-subscriptions' ) );
-		$this->description = $this->get_option( 'description', __( 'Pay in crypto (USDT, USDC, ETH, BTC or SOL). Renewals are paid with a link sent by email: nothing is charged automatically.', 'blokbay-crypto-subscriptions' ) );
+		$this->description = Blokbay_Subs_Connect::only_my_coins( $this->get_option( 'description', __( 'Pay in crypto (USDT, USDC, ETH, BTC or SOL). Renewals are paid with a link sent by email: nothing is charged automatically.', 'blokbay-crypto-subscriptions' ) ) );
 		$this->enabled     = $this->get_option( 'enabled', 'no' );
 		add_action( 'woocommerce_update_options_payment_gateways_' . $this->id, array( $this, 'process_admin_options' ) );
 		add_action( 'woocommerce_thankyou_' . $this->id, array( $this, 'thankyou_check' ) );
@@ -276,8 +276,10 @@ class Blokbay_Subs_Gateway extends WC_Payment_Gateway {
 			/* translators: 1: store currency, 2: list of accepted currencies. */
 			echo '<div class="notice notice-warning inline"><p>' . esc_html( sprintf( __( 'Blokbay accepts prices in %2$s. This store works in %1$s, so the crypto payment method stays hidden at checkout.', 'blokbay-crypto-subscriptions' ), $currency, implode( ', ', array_keys( Blokbay_Subs_API::CURRENCIES ) ) ) ) . '</p></div>';
 		}
-		$k = $this->keys();
-		if ( '' === $k['secret_key'] ) {
+		$k   = $this->keys();
+		$top = Blokbay_Subs_Connect::settings_top( $this->api() );
+		echo $top; // phpcs:ignore WordPress.Security.EscapeOutput.OutputNotEscaped -- HTML built and escaped piece by piece in Blokbay_Subs_Connect (it contains form fields, which wp_kses_post would remove).
+		if ( '' === $k['secret_key'] && false === strpos( $top, 'blokbay-connect-box' ) ) {
 			echo '<div class="notice notice-info inline"><p><strong>' . esc_html__( 'Connect your Blokbay account: until a secret key is saved, the method stays hidden at checkout.', 'blokbay-crypto-subscriptions' ) . '</strong></p><p>' . esc_html__( 'Create a free account, add your wallet addresses in "Payments on your site", then paste the secret key, the public key and the webhook signing secret below. No documents are needed.', 'blokbay-crypto-subscriptions' ) . '</p><p><a class="button button-primary" href="' . esc_url( 'https://blokbay.com/dashboard/gateway' ) . '" target="_blank" rel="noopener noreferrer">' . esc_html__( 'Connect your Blokbay account', 'blokbay-crypto-subscriptions' ) . '</a></p></div>';
 		} elseif ( '' === (string) $this->get_option( 'secret_key' ) ) {
 			echo '<div class="notice notice-success inline"><p>' . esc_html__( 'Using the keys of the Blokbay Crypto Payment Gateway plugin.', 'blokbay-crypto-subscriptions' ) . '</p></div>';
@@ -389,6 +391,7 @@ class Blokbay_Subs_Gateway extends WC_Payment_Gateway {
 		if ( '' !== $k['public_key'] && ! hash_equals( $k['public_key'], $ev['account'] ) ) {
 			return $shared ? null : array( 400, 'other account' );
 		}
+		Blokbay_Subs_Connect::webhook_seen();
 		if ( 'ping' === $ev['type'] ) {
 			return $shared ? null : array( 200, 'pong' );
 		}

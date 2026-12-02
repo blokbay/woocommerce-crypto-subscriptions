@@ -40,7 +40,7 @@ Crypto wallets cannot be charged automatically, and this plugin never tries to. 
 | Renewal model | Invoice with a Pay now link at every due date (no automatic wallet charge) |
 | Requirements | WordPress 6.6+, WooCommerce, PHP 7.4+ |
 | License | GPL-2.0-or-later |
-| Version | 1.0.0 |
+| Version | 1.1.0 |
 
 ## FAQ
 **How do I accept recurring crypto payments in WooCommerce?**
