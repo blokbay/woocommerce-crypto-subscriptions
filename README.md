@@ -26,7 +26,15 @@ Crypto wallets cannot be charged automatically, and this plugin never tries to. 
 2. Blokbay dashboard > **Payments on your site** (https://blokbay.com/dashboard/gateway): add your wallet addresses, create the **secret key**, copy the **public key** and the **webhook signing secret**.
 3. WooCommerce > Settings > Payments > **Crypto subscriptions (Blokbay)**: paste the keys and save. If the Blokbay Crypto Payment Gateway plugin is already configured, the keys can stay empty.
 4. Create a product of type **Crypto subscription**.
-5. Place a small real order to test (there is no test mode with fake money).
+5. Test it: in the Blokbay dashboard, under Payments on your site, turn on Test mode, place a subscription order and press "Simulate payment" on the payment page: no money moves. While test mode is on, real orders can also be marked as paid without any payment, so turn it off before real sales.
+
+## Test mode
+
+In the Blokbay dashboard ([Payments on your site](https://blokbay.com/dashboard/gateway)) turn on Test mode. It is off by default and turns off on its own after 24 hours. While it is on, the payments your site creates are test payments: the payment page says TEST, shows no address or QR code and has a "Simulate payment" button, which sends your site the usual payment.paid webhook with "test": true. No money moves and no fee is charged.
+
+Warning: while test mode is on, real orders on your site can also be marked as paid without any payment. Turn it off before you go back to real sales.
+
+A real payment of 1 USD with USDC on Polygon or Base also stays available, for a few cents of network fee.
 
 ## Facts
 | | |
