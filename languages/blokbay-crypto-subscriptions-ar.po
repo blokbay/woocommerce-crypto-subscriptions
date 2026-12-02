@@ -666,10 +666,10 @@ msgstr "Blokbay: تم إرسال رابط الدفع إلى العميل."
 
 #. Plugin Name of the plugin
 #: blokbay-crypto-subscriptions.php
-msgid "Blokbay Crypto Subscriptions"
-msgstr "Blokbay Crypto Subscriptions"
+msgid "Blokbay Crypto Subscriptions – Decentralized USDT & USDC Payments"
+msgstr "Blokbay Crypto Subscriptions – Decentralized USDT & USDC Payments"
 
 #. Description of the plugin
 #: blokbay-crypto-subscriptions.php
-msgid "Crypto subscriptions and recurring crypto payments for WooCommerce: weekly, monthly or yearly plans paid in USDT, USDC, ETH, BTC or SOL. Every renewal is a payment link sent by email, paid straight to your wallet. Works alone or with WooCommerce Subscriptions. 1% per payment."
-msgstr "اشتراكات ومدفوعات متكررة بالعملات المشفرة لـ WooCommerce: خطط أسبوعية أو شهرية أو سنوية تُدفع بـ USDT أو USDC أو ETH أو BTC أو SOL. كل تجديد هو رابط دفع يُرسل بالبريد الإلكتروني ويُدفع مباشرة إلى محفظتك. يعمل بمفرده أو مع WooCommerce Subscriptions. 1% لكل دفعة."
+msgid "Decentralized Crypto Payment Gateway. Crypto subscriptions and recurring crypto payments for WooCommerce: weekly, monthly or yearly plans paid in USDT, USDC, ETH, BTC or SOL. Every renewal is a payment link sent by email, paid straight to your wallet. Works alone or with WooCommerce Subscriptions. 1% per payment."
+msgstr "Decentralized Crypto Payment Gateway. اشتراكات ومدفوعات متكررة بالعملات المشفرة لـ WooCommerce: خطط أسبوعية أو شهرية أو سنوية تُدفع بـ USDT أو USDC أو ETH أو BTC أو SOL. كل تجديد هو رابط دفع يُرسل بالبريد الإلكتروني ويُدفع مباشرة إلى محفظتك. يعمل بمفرده أو مع WooCommerce Subscriptions. 1% لكل دفعة."

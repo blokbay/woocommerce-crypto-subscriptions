@@ -1,8 +1,8 @@
 <?php
 /**
- * Plugin Name:          Blokbay Crypto Subscriptions
+ * Plugin Name:          Blokbay Crypto Subscriptions – Decentralized USDT & USDC Payments
  * Plugin URI:           https://blokbay.com/crypto-payment-gateway
- * Description:          Crypto subscriptions and recurring crypto payments for WooCommerce: weekly, monthly or yearly plans paid in USDT, USDC, ETH, BTC or SOL. Every renewal is a payment link sent by email, paid straight to your wallet. Works alone or with WooCommerce Subscriptions. 1% per payment.
+ * Description:          Decentralized Crypto Payment Gateway. Crypto subscriptions and recurring crypto payments for WooCommerce: weekly, monthly or yearly plans paid in USDT, USDC, ETH, BTC or SOL. Every renewal is a payment link sent by email, paid straight to your wallet. Works alone or with WooCommerce Subscriptions. 1% per payment.
  * Version:              1.1.0
  * Requires at least:    6.6
  * Requires PHP:         7.4

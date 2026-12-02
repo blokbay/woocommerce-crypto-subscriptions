@@ -1,4 +1,4 @@
-=== Blokbay Crypto Subscriptions ===
+=== Blokbay Crypto Subscriptions – Decentralized USDT & USDC Payments ===
 Contributors: blokbay
 Tags: crypto subscriptions, recurring payments, usdt, usdc, woocommerce subscriptions
 Requires at least: 6.6
@@ -9,11 +9,11 @@ Stable tag: 1.1.0
 License: GPLv2 or later
 License URI: https://www.gnu.org/licenses/gpl-2.0.html
 
-Crypto subscriptions for WooCommerce: weekly, monthly or yearly plans paid in USDT, USDC, ETH, BTC or SOL, straight to your wallet. 1% fee.
+Decentralized Crypto Payment Gateway for subscriptions: weekly, monthly or yearly plans in USDT, USDC, ETH, BTC or SOL. 1% fee.
 
 == Description ==
 
-Blokbay Crypto Subscriptions adds recurring crypto payments to WooCommerce. Sell weekly, monthly or yearly plans, memberships, boxes or services and get paid in stablecoins (USDT and USDC), ETH, Bitcoin or SOL. Every payment goes from your customer directly to your own wallet.
+Decentralized Crypto Payment Gateway. Blokbay Crypto Subscriptions adds recurring crypto payments to WooCommerce. Sell weekly, monthly or yearly plans, memberships, boxes or services and get paid in stablecoins (USDT and USDC), ETH, Bitcoin or SOL. Every payment goes from your customer directly to your own wallet.
 
 = How renewals work =
 

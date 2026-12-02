@@ -666,10 +666,10 @@ msgstr "Blokbay: 고객에게 결제 링크를 보냈습니다."
 
 #. Plugin Name of the plugin
 #: blokbay-crypto-subscriptions.php
-msgid "Blokbay Crypto Subscriptions"
-msgstr "Blokbay Crypto Subscriptions"
+msgid "Blokbay Crypto Subscriptions – Decentralized USDT & USDC Payments"
+msgstr "Blokbay Crypto Subscriptions – Decentralized USDT & USDC Payments"
 
 #. Description of the plugin
 #: blokbay-crypto-subscriptions.php
-msgid "Crypto subscriptions and recurring crypto payments for WooCommerce: weekly, monthly or yearly plans paid in USDT, USDC, ETH, BTC or SOL. Every renewal is a payment link sent by email, paid straight to your wallet. Works alone or with WooCommerce Subscriptions. 1% per payment."
-msgstr "WooCommerce용 암호화폐 구독 및 정기 결제: USDT, USDC, ETH, BTC 또는 SOL로 결제하는 주간, 월간, 연간 플랜. 갱신할 때마다 이메일로 결제 링크가 발송되고 대금은 지갑으로 바로 들어옵니다. 단독으로 또는 WooCommerce Subscriptions와 함께 사용할 수 있습니다. 결제당 1%."
+msgid "Decentralized Crypto Payment Gateway. Crypto subscriptions and recurring crypto payments for WooCommerce: weekly, monthly or yearly plans paid in USDT, USDC, ETH, BTC or SOL. Every renewal is a payment link sent by email, paid straight to your wallet. Works alone or with WooCommerce Subscriptions. 1% per payment."
+msgstr "Decentralized Crypto Payment Gateway. WooCommerce용 암호화폐 구독 및 정기 결제: USDT, USDC, ETH, BTC 또는 SOL로 결제하는 주간, 월간, 연간 플랜. 갱신할 때마다 이메일로 결제 링크가 발송되고 대금은 지갑으로 바로 들어옵니다. 단독으로 또는 WooCommerce Subscriptions와 함께 사용할 수 있습니다. 결제당 1%."
