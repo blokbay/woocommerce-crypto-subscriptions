@@ -666,8 +666,8 @@ msgstr "Blokbay: ссылка на оплату отправлена клиен�
 
 #. Plugin Name of the plugin
 #: blokbay-crypto-subscriptions.php
-msgid "Blokbay Crypto Subscriptions for WooCommerce – USDT, USDC Recurring Payments"
-msgstr "Криптоподписки Blokbay для WooCommerce – регулярные платежи в USDT, USDC"
+msgid "Blokbay Crypto Subscriptions"
+msgstr "Blokbay Crypto Subscriptions"
 
 #. Description of the plugin
 #: blokbay-crypto-subscriptions.php

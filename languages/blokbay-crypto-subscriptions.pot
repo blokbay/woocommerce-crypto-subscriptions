@@ -665,7 +665,7 @@ msgstr ""
 
 #. Plugin Name of the plugin
 #: blokbay-crypto-subscriptions.php
-msgid "Blokbay Crypto Subscriptions for WooCommerce – USDT, USDC Recurring Payments"
+msgid "Blokbay Crypto Subscriptions"
 msgstr ""
 
 #. Description of the plugin

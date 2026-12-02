@@ -1,4 +1,4 @@
-=== Blokbay Crypto Subscriptions for WooCommerce – USDT, USDC Recurring Payments ===
+=== Blokbay Crypto Subscriptions ===
 Contributors: blokbay
 Tags: crypto subscriptions, recurring payments, usdt, usdc, woocommerce subscriptions
 Requires at least: 6.6
