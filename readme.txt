@@ -5,7 +5,7 @@ Requires at least: 6.6
 Tested up to: 7.1
 Requires PHP: 7.4
 Requires Plugins: woocommerce
-Stable tag: 1.0.0
+Stable tag: 1.0.1
 License: GPLv2 or later
 License URI: https://www.gnu.org/licenses/gpl-2.0.html
 
@@ -122,10 +122,16 @@ Yes. Leave the keys empty in this plugin to use the same keys, and keep the webh
 
 == Changelog ==
 
+= 1.0.1 =
+* Fix: on the product screen the price fields now show for the "Crypto subscription" type, on new and existing products.
+
 = 1.0.0 =
 * First release: product type "Crypto subscription", renewal orders with payment link by email, reminders, grace period, suspension and expiry, customer account page, WooCommerce Subscriptions support, 16 languages.
 
 == Upgrade Notice ==
+
+= 1.0.1 =
+Shows the price fields for the "Crypto subscription" product type in the product editor.
 
 = 1.0.0 =
 First release.

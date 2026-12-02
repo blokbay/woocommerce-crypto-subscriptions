@@ -55,7 +55,7 @@ class Blokbay_Subs_Product_Type {
 		add_filter( 'woocommerce_product_class', array( __CLASS__, 'product_class' ), 10, 2 );
 		add_action( 'woocommerce_product_options_general_product_data', array( __CLASS__, 'fields' ) );
 		add_action( 'woocommerce_admin_process_product_object', array( __CLASS__, 'save' ) );
-		add_action( 'admin_enqueue_scripts', array( __CLASS__, 'admin_script' ) );
+		add_action( 'admin_enqueue_scripts', array( __CLASS__, 'admin_script' ), 20 );
 		add_filter( 'woocommerce_get_price_html', array( __CLASS__, 'price_html' ), 10, 2 );
 		add_filter( 'woocommerce_get_item_data', array( __CLASS__, 'item_data' ), 10, 2 );
 		add_filter( 'woocommerce_add_to_cart_handler', array( __CLASS__, 'add_to_cart_handler' ), 10, 2 );
@@ -156,14 +156,21 @@ class Blokbay_Subs_Product_Type {
 	/**
 	 * On the product screen, shows the price, inventory and shipping options also for this type (they are tagged "show_if_simple").
 	 *
+	 * Runs at priority 20, after WooCommerce has registered its product screen script (its admin assets hook in later than this
+	 * plugin, so at the default priority the WooCommerce handle did not exist yet and the script was never printed). The code goes in
+	 * a small handle of its own that depends on the WooCommerce script, printed in the footer, so it always runs after it.
+	 *
 	 * @param string $hook Admin page.
 	 */
 	public static function admin_script( $hook ) {
 		if ( ! in_array( $hook, array( 'post.php', 'post-new.php' ), true ) || 'product' !== get_post_type() && ! ( isset( $_GET['post_type'] ) && 'product' === sanitize_key( wp_unslash( $_GET['post_type'] ) ) ) ) { // phpcs:ignore WordPress.Security.NonceVerification.Recommended -- only decides whether to print a script.
 			return;
 		}
+		$deps = wp_script_is( 'wc-admin-product-meta-boxes', 'registered' ) ? array( 'jquery', 'wc-admin-product-meta-boxes' ) : array( 'jquery' );
+		wp_register_script( 'blokbay-subs-product-admin', false, $deps, BLOKBAY_SUBS_VERSION, true );
+		wp_enqueue_script( 'blokbay-subs-product-admin' );
 		$type = esc_js( Blokbay_Subs_Product::TYPE );
-		wp_add_inline_script( 'wc-admin-product-meta-boxes', "jQuery(function($){ $('.show_if_simple').addClass('show_if_{$type}'); $('.options_group.pricing').addClass('show_if_{$type}'); $('select#product-type').trigger('change'); });" );
+		wp_add_inline_script( 'blokbay-subs-product-admin', "jQuery(function($){ $('.show_if_simple').addClass('show_if_{$type}'); $('.options_group.pricing').addClass('show_if_{$type}'); $('select#product-type').trigger('change'); });" );
 	}
 
 	/**

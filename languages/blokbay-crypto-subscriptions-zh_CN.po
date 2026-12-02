@@ -1,7 +1,7 @@
 msgid ""
 msgstr ""
 "Language: zh_CN\n"
-"Project-Id-Version: Blokbay Crypto Subscriptions 1.0.0\n"
+"Project-Id-Version: Blokbay Crypto Subscriptions 1.0.1\n"
 "Report-Msgid-Bugs-To: https://wordpress.org/support/plugin/blokbay-crypto-subscriptions\n"
 "MIME-Version: 1.0\n"
 "Content-Type: text/plain; charset=UTF-8\n"
@@ -287,7 +287,7 @@ msgstr "每年"
 msgid "The regular price is paid at sign-up and then once per period, with a crypto payment link sent by email."
 msgstr "常规价格在注册时支付，之后每个周期支付一次，付款链接通过电子邮件发送。"
 
-#: includes/class-blokbay-subs-product.php:122 includes/class-blokbay-subs-product.php:206
+#: includes/class-blokbay-subs-product.php:122 includes/class-blokbay-subs-product.php:213
 msgid "Number of payments"
 msgstr "付款次数"
 
@@ -300,12 +300,12 @@ msgid "Optional. Total number of payments, the first one included. Leave empty f
 msgstr "可选。付款总次数，包括第一次。留空则订阅持续到取消为止。"
 
 #. translators: %d: total number of payments.
-#: includes/class-blokbay-subs-product.php:183
+#: includes/class-blokbay-subs-product.php:190
 #, php-format
 msgid "Number of payments: %d"
 msgstr "付款次数：%d"
 
-#: includes/class-blokbay-subs-product.php:201
+#: includes/class-blokbay-subs-product.php:208
 msgid "Renewal"
 msgstr "续订"
 
