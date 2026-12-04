@@ -24,6 +24,7 @@ if ( is_multisite() ) {
 		delete_option( 'blokbay_subs_webhook_ok' );
 		delete_option( 'blokbay_subs_coins' );
 		delete_transient( 'blokbay_subs_connect_status' );
+		delete_transient( 'blokbay_subs_account' );
 		wp_clear_scheduled_hook( 'blokbay_subs_cron' );
 		restore_current_blog();
 	}
@@ -34,5 +35,6 @@ if ( is_multisite() ) {
 	delete_option( 'blokbay_subs_webhook_ok' );
 	delete_option( 'blokbay_subs_coins' );
 	delete_transient( 'blokbay_subs_connect_status' );
+	delete_transient( 'blokbay_subs_account' );
 	wp_clear_scheduled_hook( 'blokbay_subs_cron' );
 }

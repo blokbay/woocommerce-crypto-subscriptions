@@ -5,7 +5,7 @@ Requires at least: 6.6
 Tested up to: 7.1
 Requires PHP: 7.4
 Requires Plugins: woocommerce
-Stable tag: 1.1.0
+Stable tag: 1.1.1
 License: GPLv2 or later
 License URI: https://www.gnu.org/licenses/gpl-2.0.html
 
@@ -46,7 +46,7 @@ Blokbay never holds your money: there is no balance to withdraw and nothing that
 * Product type "Crypto subscription": weekly, monthly or yearly billing, optional number of payments. Month-end dates are kept (31 January, 28 February, 31 March...).
 * "Crypto subscriptions" page in the customer account, with "Pay now" and "Cancel". A cancelled subscription stays active until the end of the period already paid.
 * List of subscriptions under WooCommerce, with "Send payment link now" and "Cancel".
-* Renewal emails, reminders, suspension and expiry emails, in the customer's language (16 languages included).
+* Renewal emails, reminders, suspension and expiry emails, in the customer's language (translations through translate.wordpress.org).
 * Signed webhooks (HMAC SHA-256), with a status check through the API if a webhook is late.
 * Uses the keys of the Blokbay Crypto Payment Gateway plugin if it is already installed, and reads renewal payments from its webhook address.
 * Classic checkout, Cart and Checkout blocks, High-Performance Order Storage (HPOS).
@@ -65,6 +65,10 @@ This plugin connects to the Blokbay payments service (https://blokbay.com), whic
 
 What is sent and when:
 
+* Opening the plugin settings page sends nothing. In the admin area the plugin contacts Blokbay only when an administrator presses one of the buttons below.
+* "Connect with Blokbay" (button in the settings): the plugin first asks `https://blokbay.com/api/v1/connect/status` whether the one-click connection is available (no store or user data is sent; the answer is cached for up to 6 hours). The browser is then sent to `https://blokbay.com/connect` with the address of the store, the address to come back to, the webhook address of the store, the platform name ("wp-subscriptions"), the language of the administrator, a random state and a code challenge. After the administrator confirms on blokbay.com, the plugin sends the one-time code and its code verifier to `https://blokbay.com/api/v1/connect/token` and receives the API keys of the account, which it saves in the plugin settings.
+* "Start with just a wallet" (Activate button): the plugin sends to `https://blokbay.com/api/v1/connect/express` the address of the store, its webhook address, the platform name, the language, and the email and wallet address typed in the form. Blokbay creates an account for that email and answers with the API keys.
+* "Check connection" (button in the Status panel of the settings; it also runs once right after a successful "Connect with Blokbay" or "Activate"): the plugin asks `https://blokbay.com/api/v1/connect/status` (no data is sent) and `https://blokbay.com/api/v1/account` with your secret key. Blokbay answers with yes/no flags (wallet set, webhook set and its host name), the coins the account can receive and the amount and date of the last payment received. No customer data is sent. The answer is kept for one day to show the panel.
 * When a customer pays an order with this method (at checkout, or with the "Pay now" link of a renewal), the plugin sends to `https://blokbay.com/api/v1/payments`, with your secret key: the order total in the store currency, the currency, the order number, a description ("Order 123"), the billing email of the customer, the address of the order received page and of the cancel or account page, and an `Idempotency-Key` header built from the order id, the order key and the amount. The customer is then redirected to the Blokbay payment page.
 * When the customer returns to the order received page, and once an hour for open renewal orders, the plugin asks `https://blokbay.com/api/v1/payments/<payment id>` for the payment status (no customer data is sent).
 * Blokbay sends signed webhook requests to your store (`https://your-store/?wc-api=blokbay_subs`, or the address of the Blokbay Crypto Payment Gateway plugin) when a payment is paid or expires. The plugin only reads them.
@@ -131,6 +135,11 @@ A real payment of 1 USD with USDC on Polygon or Base also stays available, for a
 
 == Changelog ==
 
+= 1.1.1 =
+* Privacy: opening the settings page no longer contacts Blokbay. The connection check runs only when you press "Check connection" (new button in the Status panel), "Connect with Blokbay" or "Activate".
+* Translations are no longer bundled in the plugin: WordPress loads them from translate.wordpress.org. The .pot file stays in /languages.
+* The "External services" section of this readme lists every request to blokbay.com, with what is sent and when.
+
 = 1.1.0 =
 * Connect with Blokbay in one click: a button in the settings signs you in to Blokbay, lets you confirm your wallet address and brings you back with the API keys and the webhook set up. Nothing to copy.
 * Start with just a wallet: enter a wallet address and an email in the settings and press Activate; payments go straight to that wallet.
@@ -146,6 +155,9 @@ A real payment of 1 USD with USDC on Polygon or Base also stays available, for a
 * First release: product type "Crypto subscription", renewal orders with payment link by email, reminders, grace period, suspension and expiry, customer account page, WooCommerce Subscriptions support, 16 languages.
 
 == Upgrade Notice ==
+
+= 1.1.1 =
+The settings page makes no request to Blokbay until you press a button. Translations now come from translate.wordpress.org.
 
 = 1.1.0 =
 One-click setup with "Connect with Blokbay", a wallet-only start and a status panel. Saved keys keep working.

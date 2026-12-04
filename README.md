@@ -48,7 +48,7 @@ A real payment of 1 USD with USDC on Polygon or Base also stays available, for a
 | Renewal model | Invoice with a Pay now link at every due date (no automatic wallet charge) |
 | Requirements | WordPress 6.6+, WooCommerce, PHP 7.4+ |
 | License | GPL-2.0-or-later |
-| Version | 1.1.0 |
+| Version | 1.1.1 |
 
 ## FAQ
 **How do I accept recurring crypto payments in WooCommerce?**
