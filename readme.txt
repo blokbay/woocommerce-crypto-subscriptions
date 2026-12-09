@@ -15,6 +15,10 @@ Decentralized Crypto Payment Gateway for subscriptions: weekly, monthly or yearl
 
 Decentralized Crypto Payment Gateway. Blokbay Crypto Subscriptions adds recurring crypto payments to WooCommerce. Sell weekly, monthly or yearly plans, memberships, boxes or services and get paid in stablecoins (USDT and USDC), ETH, Bitcoin or SOL. Every payment goes from your customer directly to your own wallet.
 
+Video: set up a crypto subscription product, step by step.
+
+https://www.youtube.com/watch?v=1QrnXeecpEk
+
 = How renewals work =
 
 Crypto wallets cannot be charged automatically, and this plugin never tries to. Every renewal is an invoice:
