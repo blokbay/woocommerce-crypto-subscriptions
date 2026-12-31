@@ -48,7 +48,10 @@ A real payment of 1 USD with USDC on Polygon or Base also stays available, for a
 | Renewal model | Invoice with a Pay now link at every due date (no automatic wallet charge) |
 | Requirements | WordPress 6.6+, WooCommerce, PHP 7.4+ |
 | License | GPL-2.0-or-later |
-| Version | 1.1.1 |
+| Version | 1.1.2 |
+
+## Optional chat button (since 1.1.2)
+Off by default. In **Settings > Blokbay Chat** write your @nickname and turn the button on: your store shows a plain link that opens an end-to-end encrypted chat with you on [Blokbay Chat](https://chat.blokbay.com/). You and your customers sign in with a crypto wallet such as MetaMask: no password, no email, no phone number. No script and no request from your site; never on the cart and checkout pages.
 
 ## FAQ
 **How do I accept recurring crypto payments in WooCommerce?**

@@ -2,10 +2,10 @@
 Contributors: blokbay
 Tags: crypto subscriptions, recurring payments, usdt, usdc, woocommerce subscriptions
 Requires at least: 6.6
-Tested up to: 7.1
+Tested up to: 7.2
 Requires PHP: 7.4
 Requires Plugins: woocommerce
-Stable tag: 1.1.1
+Stable tag: 1.1.2
 License: GPLv2 or later
 License URI: https://www.gnu.org/licenses/gpl-2.0.html
 
@@ -45,6 +45,10 @@ Blokbay never holds your money: there is no balance to withdraw and nothing that
 * No monthly fee, no setup fee.
 * No documents to send: open your Blokbay account with your email, add your wallet address and paste your keys.
 
+= Optional: a private chat button =
+
+Give your customers a private way to write to you: turn on the chat button in Settings > Blokbay Chat, write your @nickname and a button on your store opens an end-to-end encrypted chat with you on [Blokbay Chat](https://chat.blokbay.com/). You and your customers sign in with a crypto wallet such as MetaMask: no password, no email, no phone number. The button is off by default, it is a plain link and it never appears on the cart and checkout pages. Your customers can also send you USDC or USDT in the chat; the fee is 1% and is paid by the person who receives.
+
 = Features =
 
 * Product type "Crypto subscription": weekly, monthly or yearly billing, optional number of payments. Month-end dates are kept (31 January, 28 February, 31 March...).
@@ -77,7 +81,17 @@ What is sent and when:
 * When the customer returns to the order received page, and once an hour for open renewal orders, the plugin asks `https://blokbay.com/api/v1/payments/<payment id>` for the payment status (no customer data is sent).
 * Blokbay sends signed webhook requests to your store (`https://your-store/?wc-api=blokbay_subs`, or the address of the Blokbay Crypto Payment Gateway plugin) when a payment is paid or expires. The plugin only reads them.
 
+Blokbay Chat (https://chat.blokbay.com), only if you turn on the optional chat button:
+
+* The chat button is off by default. When you turn it on in Settings > Blokbay Chat, the plugin puts on your site a link to `https://chat.blokbay.com/@your-nickname`. Blokbay Chat is a messaging service operated by Blokbay, the author of this plugin.
+* The plugin itself sends no data to Blokbay Chat, neither from your site nor from your dashboard: no remote request, no script, font, image or iframe from outside, no cookie. It cannot check whether a nickname exists.
+* When someone clicks the button, or a link to the chat in the settings page, their browser opens chat.blokbay.com in a new tab, as with any other link. The address contains your nickname and nothing about the visitor, the page or the product, and the button asks the browser not to tell the chat which page the visitor came from. From then on the visitor is using Blokbay Chat, under its own terms.
+* Terms of use of Blokbay Chat: https://chat.blokbay.com/terms
+* What Blokbay Chat stores and for how long: https://chat.blokbay.com/what-we-store
+
 Renewal emails are sent by your own store through WordPress. No data is sent to any other service, and the plugin does not collect usage statistics.
+
+Terms and privacy of the Blokbay payments service:
 
 * Terms of service: https://blokbay.com/terms
 * Privacy policy: https://blokbay.com/privacy
@@ -130,6 +144,10 @@ Warning: while test mode is on, real orders on your site can also be marked as p
 
 A real payment of 1 USD with USDC on Polygon or Base also stays available, for a few cents of network fee.
 
+= Can customers write to me in private from my store? =
+
+Yes, if you turn on the chat button. Open [chat.blokbay.com](https://chat.blokbay.com/), sign in with your crypto wallet and choose your @nickname, then go to Settings > Blokbay Chat in WordPress, write the nickname, turn the button on and save. Your customers need a crypto wallet such as MetaMask to sign in. Messages are end-to-end encrypted: only you and your customer can read them. If you also use the plugin Blokbay Chat Button, the button appears once.
+
 == Screenshots ==
 
 1. Product type "Crypto subscription" with billing period and number of payments.
@@ -138,6 +156,11 @@ A real payment of 1 USD with USDC on Polygon or Base also stays available, for a
 4. Renewal email with the "Pay now" button.
 
 == Changelog ==
+
+= 1.1.2 =
+* New, optional and off by default: a chat button that opens an end-to-end encrypted chat with you on Blokbay Chat. Turn it on in Settings > Blokbay Chat with your @nickname. It is a plain link: no script, no request from your site, never on the cart and checkout pages.
+* No change to how payments and renewals work. If you do not turn the button on, nothing changes on your store.
+* Tested with WordPress 7.2 and WooCommerce 11.4.
 
 = 1.1.1 =
 * Privacy: opening the settings page no longer contacts Blokbay. The connection check runs only when you press "Check connection" (new button in the Status panel), "Connect with Blokbay" or "Activate".
@@ -159,6 +182,9 @@ A real payment of 1 USD with USDC on Polygon or Base also stays available, for a
 * First release: product type "Crypto subscription", renewal orders with payment link by email, reminders, grace period, suspension and expiry, customer account page, WooCommerce Subscriptions support, 16 languages.
 
 == Upgrade Notice ==
+
+= 1.1.2 =
+New optional chat button, off by default. Payments, renewals and your saved settings do not change.
 
 = 1.1.1 =
 The settings page makes no request to Blokbay until you press a button. Translations now come from translate.wordpress.org.

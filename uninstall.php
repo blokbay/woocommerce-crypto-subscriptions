@@ -38,3 +38,6 @@ if ( is_multisite() ) {
 	delete_transient( 'blokbay_subs_account' );
 	wp_clear_scheduled_hook( 'blokbay_subs_cron' );
 }
+
+require_once __DIR__ . '/includes/class-blokbay-subs-chat.php';
+Blokbay_Subs_Chat::uninstall( WP_UNINSTALL_PLUGIN );

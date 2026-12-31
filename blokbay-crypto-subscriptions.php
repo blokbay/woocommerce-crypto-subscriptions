@@ -3,7 +3,7 @@
  * Plugin Name:          Blokbay Crypto Subscriptions – Decentralized USDT & USDC Payments
  * Plugin URI:           https://blokbay.com/crypto-payment-gateway
  * Description:          Decentralized Crypto Payment Gateway. Crypto subscriptions and recurring crypto payments for WooCommerce: weekly, monthly or yearly plans paid in USDT, USDC, ETH, BTC or SOL. Every renewal is a payment link sent by email, paid straight to your wallet. Works alone or with WooCommerce Subscriptions. 1% per payment.
- * Version:              1.1.1
+ * Version:              1.1.2
  * Requires at least:    6.6
  * Requires PHP:         7.4
  * Requires Plugins:     woocommerce
@@ -14,14 +14,14 @@
  * Text Domain:          blokbay-crypto-subscriptions
  * Domain Path:          /languages
  * WC requires at least: 9.0
- * WC tested up to:      11.3
+ * WC tested up to:      11.4
  *
  * @package Blokbay_Subs
  */
 
 defined( 'ABSPATH' ) || exit;
 
-define( 'BLOKBAY_SUBS_VERSION', '1.1.1' );
+define( 'BLOKBAY_SUBS_VERSION', '1.1.2' );
 define( 'BLOKBAY_SUBS_FILE', __FILE__ );
 
 /**
@@ -76,12 +76,27 @@ function blokbay_subs_init() {
 			},
 		)
 	);
+	require_once __DIR__ . '/includes/class-blokbay-subs-chat.php';
+	Blokbay_Subs_Chat::init( __FILE__, BLOKBAY_SUBS_VERSION );
 	if ( is_admin() ) {
+		add_action( 'woocommerce_settings_checkout', 'blokbay_subs_chat_row', 20 );
 		require_once $dir . 'class-blokbay-subs-admin.php';
 		Blokbay_Subs_Admin::init();
 	}
 }
 add_action( 'plugins_loaded', 'blokbay_subs_init' );
+
+/**
+ * One line under the settings of the plugin, with the link to the settings of the optional chat button.
+ */
+function blokbay_subs_chat_row() {
+	// phpcs:ignore WordPress.Security.NonceVerification.Recommended -- read-only check of the current screen.
+	$section = isset( $_GET['section'] ) ? sanitize_key( wp_unslash( $_GET['section'] ) ) : '';
+	if ( 'blokbay_subs' !== $section || ! current_user_can( Blokbay_Subs_Chat::CAPABILITY ) ) {
+		return;
+	}
+	echo '<p id="blokbay-chat-row"><strong>' . esc_html__( 'Chat button', 'blokbay-crypto-subscriptions' ) . ':</strong> ' . esc_html__( 'Give your customers a private way to write to you. It is optional and off until you turn it on.', 'blokbay-crypto-subscriptions' ) . ' <a href="' . esc_url( Blokbay_Subs_Chat::settings_url() ) . '">' . esc_html__( 'Set up the chat button', 'blokbay-crypto-subscriptions' ) . '</a></p>';
+}
 
 /**
  * Adds the gateway to the WooCommerce list.
